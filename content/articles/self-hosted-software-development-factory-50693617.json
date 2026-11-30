@@ -1,0 +1,156 @@
+{
+  "slug": "self-hosted-software-development-factory-50693617",
+  "title": "Self-hosted software development factory: Context, Claims, and Sources",
+  "description": "Self-hosted software development factory — How I vibe-coded a remote, agentic, fully self-hosted, software development factory. Read the context, source, and verification questions.",
+  "category": "tools",
+  "type": "trend",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "sourceData": {
+    "id": "hn-50693617",
+    "name": "Self-hosted software development factory",
+    "fullName": "hn:self-hosted-software-development-factory",
+    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+    "description": "Self-hosted software development factory",
+    "language": "Various",
+    "stars": 245,
+    "starsGrowth": 245,
+    "forks": 0,
+    "openIssues": 0,
+    "topics": [],
+    "license": "N/A",
+    "createdAt": "2026-11-29T23:36:19.000Z",
+    "updatedAt": "2026-11-29T23:36:19.000Z",
+    "homepage": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+    "source": "hackernews",
+    "category": "tools"
+  },
+  "relatedSlugs": [
+    "pcapanalyzer-self-hosted-pcap-analyzer-with-27-problem-det-50594132",
+    "show-hn-mastra-factory-the-open-source-software-factory-we-50548660",
+    "show-hn-arcadeia-a-self-hosted-media-library-with-animated-49957044",
+    "show-hn-i-built-self-hosted-deployment-automation-tool-for-49430259"
+  ],
+  "tags": [],
+  "bodyHtml": "<p class=\"article-dek\"><strong>A concise reading guide to the original source, the discussion's attention signal, and the claims that still need verification.</strong></p>\n<h2>The short version</h2>\n<p>How I vibe-coded a remote, agentic, fully self-hosted, software development factory.</p>\n<h2>Why it drew attention</h2>\n<p>The collected source record shows 245 points, 113 comments, and published 2026-11-29.</p>\n<p>Points and comments measure interest at one moment; they do not verify the linked article or settle the debate.</p>\n<h2>What to question</h2>\n<p>Identify the author's central claim, then look for primary documents, reproducible evidence, corrections, and important missing context.</p>\n<p>Distinguish statements in the original article from interpretations added in the comment thread.</p>\n<h2>Read it in this order</h2>\n<p>Open the linked source first and note its evidence. Then read the Hacker News comments for counterexamples, corrections, and additional references. Recheck any important conclusion against a primary source.</p>\n<h2>Bottom line</h2>\n<p>This discussion is useful as a map of questions and reactions, not as independent proof. The most reliable takeaway comes from comparing Self-hosted software development factory with the primary evidence it cites.</p>\n<h2>Read the original discussion</h2>\n<p>Open the original source, look for primary evidence, and consider corrections or later developments. Community voting provides context but does not verify a story's claims.</p>\n<h2>At a glance</h2>\n<div class=\"stats-box\">\n  <div class=\"stat\"><span class=\"stat-value\">▲ 245</span><span class=\"stat-label\">Hacker News Points</span></div>\n  <div class=\"stat\"><span class=\"stat-value\">💬 113</span><span class=\"stat-label\">Comments at collection</span></div>\n</div>\n<p>Hacker News points are a time-specific attention signal, not a software adoption metric.</p>\n<h2>Sources and methodology</h2>\n<p>This guide uses public records collected on 2026-11-30. Source completeness is <strong>High</strong>; this label is not a product rating.</p>\n<details class=\"evidence-details\">\n<summary>View the supporting source data</summary>\n<ul>\n  <li>\n    <strong>Comments at collection:</strong> 113\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50693617.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Points at collection:</strong> 245\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50693617.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Author:</strong> ingve\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50693617.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Hacker News item:</strong> 50.7M\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50693617.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Published:</strong> 2026-11-29\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50693617.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Story title:</strong> Self-hosted software development factory\n    — <a href=\"https://news.ycombinator.com/item?id=50693617\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Original source summary:</strong> How I vibe-coded a remote, agentic, fully self-hosted, software development factory.\n    — <a href=\"https://kudmitry.com/articles/self-hosted-software-development-factory/\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n</ul>\n<h3>Evidence limitations</h3>\n<ul>\n  <li>Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.</li>\n  <li>Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed.</li>\n</ul>\n</details>\n<p><em>Data note:</em> This automated workflow updated the guide on 2026-11-30 from public Hacker News story records. Metrics can change after collection. No independent product testing or endorsement is claimed.</p>",
+  "evidence": {
+    "sourceId": "hn-50693617",
+    "fetchedAt": "2026-11-30T13:56:11.639Z",
+    "score": 100,
+    "officialUrls": [
+      "https://news.ycombinator.com/item?id=50693617",
+      "https://hacker-news.firebaseio.com/v0/item/50693617.json",
+      "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+    ],
+    "items": [
+      {
+        "label": "Comments at collection",
+        "value": "113",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50693617.json",
+        "observedAt": "2026-11-30T13:56:11.639Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Points at collection",
+        "value": "245",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50693617.json",
+        "observedAt": "2026-11-30T13:56:11.639Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Author",
+        "value": "ingve",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50693617.json",
+        "observedAt": "2026-11-30T13:56:11.639Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Hacker News item",
+        "value": "50693617",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50693617.json",
+        "observedAt": "2026-11-30T13:56:11.639Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Published",
+        "value": "2026-11-29T23:36:19.000Z",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50693617.json",
+        "observedAt": "2026-11-30T13:56:11.639Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Story title",
+        "value": "Self-hosted software development factory",
+        "url": "https://news.ycombinator.com/item?id=50693617",
+        "observedAt": "2026-11-30T13:56:11.639Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Original source summary",
+        "value": "How I vibe-coded a remote, agentic, fully self-hosted, software development factory.",
+        "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+        "observedAt": "2026-11-30T13:56:11.639Z",
+        "kind": "documentation"
+      }
+    ],
+    "warnings": [
+      "Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.",
+      "Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed."
+    ]
+  },
+  "editorial": {
+    "mode": "deterministic",
+    "qualityScore": 92,
+    "claims": [
+      {
+        "text": "Comments at collection: 113 (observed 2026-11-30)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50693617.json"
+        ]
+      },
+      {
+        "text": "Points at collection: 245 (observed 2026-11-30)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50693617.json"
+        ]
+      },
+      {
+        "text": "Author: ingve (observed 2026-11-30)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50693617.json"
+        ]
+      },
+      {
+        "text": "Hacker News item: 50693617 (observed 2026-11-30)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50693617.json"
+        ]
+      },
+      {
+        "text": "Published: 2026-11-29T23:36:19.000Z (observed 2026-11-30)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50693617.json"
+        ]
+      },
+      {
+        "text": "Story title: Self-hosted software development factory (observed 2026-11-30)",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=50693617"
+        ]
+      },
+      {
+        "text": "Original source summary: How I vibe-coded a remote, agentic, fully self-hosted, software development factory. (observed 2026-11-30)",
+        "evidenceUrls": [
+          "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+        ]
+      }
+    ],
+    "review": {
+      "status": "not-configured",
+      "issues": [],
+      "reviewedAt": "2026-11-30T13:56:11.639Z"
+    },
+    "generatedAt": "2026-11-30T13:56:11.639Z"
+  },
+  "indexable": true
+}

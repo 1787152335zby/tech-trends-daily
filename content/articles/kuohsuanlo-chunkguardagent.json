@@ -34,10 +34,10 @@
     "category": "backend"
   },
   "relatedSlugs": [
-    "elephant-in-the-server-room-50-of-wordpress-sites-run-php-50683972",
     "the-backend-that-ran-every-game-we-made-ten-years-and-coun-49799702",
     "tailscale-traces-database-corruption-to-16y-o-sqlite-wal-r-49272832",
-    "steelbrain-metal2vulkan"
+    "steelbrain-metal2vulkan",
+    "shiroryu9-community-ops-kit"
   ],
   "tags": [
     "bytecode-instrumentation",
