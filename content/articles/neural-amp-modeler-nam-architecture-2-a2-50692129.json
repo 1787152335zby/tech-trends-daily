@@ -1,0 +1,156 @@
+{
+  "slug": "neural-amp-modeler-nam-architecture-2-a2-50692129",
+  "title": "Neural Amp Modeler (Nam) Architecture 2 (A2): Context, Claims, and Sources",
+  "description": "Neural Amp Modeler (Nam) Architecture 2 (A2) — The most accurate and best sounding amp modeling technology in history. Open source. Runs on a $3 chip. Availab… Read the context, source, and verification questions.",
+  "category": "ai-ml",
+  "type": "trend",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "sourceData": {
+    "id": "hn-50692129",
+    "name": "Neural Amp Modeler (Nam) Architecture 2 (A2)",
+    "fullName": "hn:neural-amp-modeler-nam-architecture-2-a2",
+    "url": "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2",
+    "description": "Neural Amp Modeler (Nam) Architecture 2 (A2)",
+    "language": "Various",
+    "stars": 20,
+    "starsGrowth": 20,
+    "forks": 0,
+    "openIssues": 0,
+    "topics": [],
+    "license": "N/A",
+    "createdAt": "2026-11-29T21:05:26.000Z",
+    "updatedAt": "2026-11-29T21:05:26.000Z",
+    "homepage": "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2",
+    "source": "hackernews",
+    "category": "ai-ml"
+  },
+  "relatedSlugs": [
+    "neural-chip-decodes-interactions-between-brain-regions-50222525",
+    "show-hn-a-competition-for-small-neural-networks-that-play-49776523",
+    "universality-of-gradient-descent-neural-network-training-49368828",
+    "i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-50699217"
+  ],
+  "tags": [],
+  "bodyHtml": "<p class=\"article-dek\"><strong>A concise reading guide to the original source, the discussion's attention signal, and the claims that still need verification.</strong></p>\n<h2>The short version</h2>\n<p>The most accurate and best sounding amp modeling technology in history. Open source. Runs on a $3 chip. Available now.</p>\n<h2>Why it drew attention</h2>\n<p>The collected source record shows 20 points, 4 comments, and published 2026-11-29.</p>\n<p>Points and comments measure interest at one moment; they do not verify the linked article or settle the debate.</p>\n<h2>What to question</h2>\n<p>Check whether model, dataset, benchmark, cost, and deployment claims link to primary documentation or reproducible results.</p>\n<p>Distinguish statements in the original article from interpretations added in the comment thread.</p>\n<h2>Read it in this order</h2>\n<p>Open the linked source first and note its evidence. Then read the Hacker News comments for counterexamples, corrections, and additional references. Recheck any important conclusion against a primary source.</p>\n<h2>Bottom line</h2>\n<p>This discussion is useful as a map of questions and reactions, not as independent proof. The most reliable takeaway comes from comparing Neural Amp Modeler (Nam) Architecture 2 (A2) with the primary evidence it cites.</p>\n<h2>Read the original discussion</h2>\n<p>Open the original source, look for primary evidence, and consider corrections or later developments. Community voting provides context but does not verify a story's claims.</p>\n<h2>At a glance</h2>\n<div class=\"stats-box\">\n  <div class=\"stat\"><span class=\"stat-value\">▲ 20</span><span class=\"stat-label\">Hacker News Points</span></div>\n  <div class=\"stat\"><span class=\"stat-value\">💬 4</span><span class=\"stat-label\">Comments at collection</span></div>\n</div>\n<p>Hacker News points are a time-specific attention signal, not a software adoption metric.</p>\n<h2>Sources and methodology</h2>\n<p>This guide uses public records collected on 2026-12-01. Source completeness is <strong>High</strong>; this label is not a product rating.</p>\n<details class=\"evidence-details\">\n<summary>View the supporting source data</summary>\n<ul>\n  <li>\n    <strong>Comments at collection:</strong> 4\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50692129.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Points at collection:</strong> 20\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50692129.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Author:</strong> dsego\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50692129.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Hacker News item:</strong> 50.7M\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50692129.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Published:</strong> 2026-11-29\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50692129.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Story title:</strong> Neural Amp Modeler (Nam) Architecture 2 (A2)\n    — <a href=\"https://news.ycombinator.com/item?id=50692129\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Original source summary:</strong> The most accurate and best sounding amp modeling technology in history. Open source. Runs on a $3 chip. Available now.\n    — <a href=\"https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n</ul>\n<h3>Evidence limitations</h3>\n<ul>\n  <li>Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.</li>\n  <li>Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed.</li>\n</ul>\n</details>\n<p><em>Data note:</em> This automated workflow updated the guide on 2026-12-01 from public Hacker News story records. Metrics can change after collection. No independent product testing or endorsement is claimed.</p>",
+  "evidence": {
+    "sourceId": "hn-50692129",
+    "fetchedAt": "2026-12-01T21:25:23.658Z",
+    "score": 100,
+    "officialUrls": [
+      "https://news.ycombinator.com/item?id=50692129",
+      "https://hacker-news.firebaseio.com/v0/item/50692129.json",
+      "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2"
+    ],
+    "items": [
+      {
+        "label": "Comments at collection",
+        "value": "4",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50692129.json",
+        "observedAt": "2026-12-01T21:25:23.658Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Points at collection",
+        "value": "20",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50692129.json",
+        "observedAt": "2026-12-01T21:25:23.658Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Author",
+        "value": "dsego",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50692129.json",
+        "observedAt": "2026-12-01T21:25:23.658Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Hacker News item",
+        "value": "50692129",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50692129.json",
+        "observedAt": "2026-12-01T21:25:23.658Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Published",
+        "value": "2026-11-29T21:05:26.000Z",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50692129.json",
+        "observedAt": "2026-12-01T21:25:23.658Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Story title",
+        "value": "Neural Amp Modeler (Nam) Architecture 2 (A2)",
+        "url": "https://news.ycombinator.com/item?id=50692129",
+        "observedAt": "2026-12-01T21:25:23.658Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Original source summary",
+        "value": "The most accurate and best sounding amp modeling technology in history. Open source. Runs on a $3 chip. Available now.",
+        "url": "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2",
+        "observedAt": "2026-12-01T21:25:23.658Z",
+        "kind": "documentation"
+      }
+    ],
+    "warnings": [
+      "Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.",
+      "Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed."
+    ]
+  },
+  "editorial": {
+    "mode": "deterministic",
+    "qualityScore": 92,
+    "claims": [
+      {
+        "text": "Comments at collection: 4 (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50692129.json"
+        ]
+      },
+      {
+        "text": "Points at collection: 20 (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50692129.json"
+        ]
+      },
+      {
+        "text": "Author: dsego (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50692129.json"
+        ]
+      },
+      {
+        "text": "Hacker News item: 50692129 (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50692129.json"
+        ]
+      },
+      {
+        "text": "Published: 2026-11-29T21:05:26.000Z (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50692129.json"
+        ]
+      },
+      {
+        "text": "Story title: Neural Amp Modeler (Nam) Architecture 2 (A2) (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=50692129"
+        ]
+      },
+      {
+        "text": "Original source summary: The most accurate and best sounding amp modeling technology in history. Open source. Runs on a $3 chip. Available now. (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://www.tone3000.com/blog/introducing-neural-amp-modeler-nam-architecture-2-a2"
+        ]
+      }
+    ],
+    "review": {
+      "status": "not-configured",
+      "issues": [],
+      "reviewedAt": "2026-12-01T21:25:23.658Z"
+    },
+    "generatedAt": "2026-12-01T21:25:23.658Z"
+  },
+  "indexable": true
+}

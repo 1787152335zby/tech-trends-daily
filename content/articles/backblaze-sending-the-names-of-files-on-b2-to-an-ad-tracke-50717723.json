@@ -1,0 +1,169 @@
+{
+  "slug": "backblaze-sending-the-names-of-files-on-b2-to-an-ad-tracke-50717723",
+  "title": "Backblaze sending the names of files on B2 to an ad tracker again: Context, Claims, and Sources",
+  "description": "Backblaze sending the names of files on B2 to an ad tracker again — In 2021 Backblaze admitted to accidentally sending the names of users' files to Facebook. https://www.bleepingc… Read the context, source, and verifica…",
+  "category": "tools",
+  "type": "trend",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "sourceData": {
+    "id": "hn-50717723",
+    "name": "Backblaze sending the names of files on B2 to an ad tracker again",
+    "fullName": "hn:backblaze-sending-the-names-of-files-on-b2-to-an-ad-tracker-again",
+    "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+    "description": "Backblaze sending the names of files on B2 to an ad tracker again",
+    "language": "Various",
+    "stars": 196,
+    "starsGrowth": 196,
+    "forks": 0,
+    "openIssues": 0,
+    "topics": [],
+    "license": "N/A",
+    "createdAt": "2026-12-01T17:14:13.000Z",
+    "updatedAt": "2026-12-01T17:14:13.000Z",
+    "homepage": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+    "source": "hackernews",
+    "category": "tools"
+  },
+  "relatedSlugs": [
+    "hister-a-private-search-engine-for-the-pages-you-visit-and-49743097",
+    "gta-6-and-the-weaponization-of-copyright-50720975",
+    "amazon-ergo-a-fast-cost-effective-open-weights-model-50718402",
+    "cryptopocalypse-50716305"
+  ],
+  "tags": [],
+  "bodyHtml": "<p class=\"article-dek\"><strong>A concise reading guide to the original source, the discussion's attention signal, and the claims that still need verification.</strong></p>\n<h2>The short version</h2>\n<p>In 2021 Backblaze admitted to accidentally sending the names of users' files to Facebook. https://www.bleepingcomputer.com/news/security/backblaze-mistakenly-shared-backup-metadata-with-facebook/ After a bit of a hullabaloo over their new privacy policy I checked their site and they're doing it *again*, this time sending the data to LinkedIn. 🧵</p>\n<h2>Why it drew attention</h2>\n<p>The collected source record shows 196 points, 30 comments, and published 2026-12-01.</p>\n<p>Points and comments measure interest at one moment; they do not verify the linked article or settle the debate.</p>\n<h2>What to question</h2>\n<p>Identify the author's central claim, then look for primary documents, reproducible evidence, corrections, and important missing context.</p>\n<p>Distinguish statements in the original article from interpretations added in the comment thread.</p>\n<h2>Read it in this order</h2>\n<p>Open the linked source first and note its evidence. Then read the Hacker News comments for counterexamples, corrections, and additional references. Recheck any important conclusion against a primary source.</p>\n<h2>Bottom line</h2>\n<p>This discussion is useful as a map of questions and reactions, not as independent proof. The most reliable takeaway comes from comparing Backblaze sending the names of files on B2 to an ad tracker again with the primary evidence it cites.</p>\n<h2>Read the original discussion</h2>\n<p>Open the original source, look for primary evidence, and consider corrections or later developments. Community voting provides context but does not verify a story's claims.</p>\n<h2>At a glance</h2>\n<div class=\"stats-box\">\n  <div class=\"stat\"><span class=\"stat-value\">▲ 196</span><span class=\"stat-label\">Hacker News Points</span></div>\n  <div class=\"stat\"><span class=\"stat-value\">💬 30</span><span class=\"stat-label\">Comments at collection</span></div>\n</div>\n<p>Hacker News points are a time-specific attention signal, not a software adoption metric.</p>\n<h2>Sources and methodology</h2>\n<p>This guide uses public records collected on 2026-12-01. Source completeness is <strong>High</strong>; this label is not a product rating.</p>\n<details class=\"evidence-details\">\n<summary>View the supporting source data</summary>\n<ul>\n  <li>\n    <strong>Comments at collection:</strong> 30\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50717723.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Points at collection:</strong> 196\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50717723.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Author:</strong> CTOSian\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50717723.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Discussion text:</strong> https:&amp;#x2F;&amp;#x2F;www.reddit.com&amp;#x2F;r&amp;#x2F;backblaze&amp;#x2F;comments&amp;#x2F;1ya3iol&amp;#x2F;backblaz...\n    — <a href=\"https://news.ycombinator.com/item?id=50717723\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Hacker News item:</strong> 50.7M\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50717723.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Published:</strong> 2026-12-01\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50717723.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Story title:</strong> Backblaze sending the names of files on B2 to an ad tracker again\n    — <a href=\"https://news.ycombinator.com/item?id=50717723\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Original source summary:</strong> In 2021 Backblaze admitted to accidentally sending the names of users' files to Facebook. https://www.bleepingcomputer.com/news/security/backblaze-mistakenly-shared-backup-metadata-with-facebook/ After a bit of a hullabaloo over their new privacy policy I checked their site and they're doing it *again*, this time sending the data to LinkedIn. 🧵\n    — <a href=\"https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n</ul>\n<h3>Evidence limitations</h3>\n<ul>\n  <li>Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.</li>\n  <li>Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed.</li>\n</ul>\n</details>\n<p><em>Data note:</em> This automated workflow updated the guide on 2026-12-01 from public Hacker News story records. Metrics can change after collection. No independent product testing or endorsement is claimed.</p>",
+  "evidence": {
+    "sourceId": "hn-50717723",
+    "fetchedAt": "2026-12-01T21:25:18.542Z",
+    "score": 100,
+    "officialUrls": [
+      "https://news.ycombinator.com/item?id=50717723",
+      "https://hacker-news.firebaseio.com/v0/item/50717723.json",
+      "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b"
+    ],
+    "items": [
+      {
+        "label": "Comments at collection",
+        "value": "30",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50717723.json",
+        "observedAt": "2026-12-01T21:25:18.542Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Points at collection",
+        "value": "196",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50717723.json",
+        "observedAt": "2026-12-01T21:25:18.542Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Author",
+        "value": "CTOSian",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50717723.json",
+        "observedAt": "2026-12-01T21:25:18.542Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Discussion text",
+        "value": "https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;backblaze&#x2F;comments&#x2F;1ya3iol&#x2F;backblaz...",
+        "url": "https://news.ycombinator.com/item?id=50717723",
+        "observedAt": "2026-12-01T21:25:18.542Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Hacker News item",
+        "value": "50717723",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50717723.json",
+        "observedAt": "2026-12-01T21:25:18.542Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-01T17:14:13.000Z",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50717723.json",
+        "observedAt": "2026-12-01T21:25:18.542Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Story title",
+        "value": "Backblaze sending the names of files on B2 to an ad tracker again",
+        "url": "https://news.ycombinator.com/item?id=50717723",
+        "observedAt": "2026-12-01T21:25:18.542Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Original source summary",
+        "value": "In 2021 Backblaze admitted to accidentally sending the names of users' files to Facebook. https://www.bleepingcomputer.com/news/security/backblaze-mistakenly-shared-backup-metadata-with-facebook/ After a bit of a hullabaloo over their new privacy policy I checked their site and they're doing it *again*, this time sending the data to LinkedIn. 🧵",
+        "url": "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b",
+        "observedAt": "2026-12-01T21:25:18.542Z",
+        "kind": "documentation"
+      }
+    ],
+    "warnings": [
+      "Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.",
+      "Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed."
+    ]
+  },
+  "editorial": {
+    "mode": "deterministic",
+    "qualityScore": 92,
+    "claims": [
+      {
+        "text": "Comments at collection: 30 (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50717723.json"
+        ]
+      },
+      {
+        "text": "Points at collection: 196 (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50717723.json"
+        ]
+      },
+      {
+        "text": "Author: CTOSian (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50717723.json"
+        ]
+      },
+      {
+        "text": "Discussion text: https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;backblaze&#x2F;comments&#x2F;1ya3iol&#x2F;backblaz... (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=50717723"
+        ]
+      },
+      {
+        "text": "Hacker News item: 50717723 (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50717723.json"
+        ]
+      },
+      {
+        "text": "Published: 2026-12-01T17:14:13.000Z (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50717723.json"
+        ]
+      },
+      {
+        "text": "Story title: Backblaze sending the names of files on B2 to an ad tracker again (observed 2026-12-01)",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=50717723"
+        ]
+      },
+      {
+        "text": "Original source summary: In 2021 Backblaze admitted to accidentally sending the names of users' files to Facebook. https://www.bleepingcomputer.com/news/security/backblaze-mistakenly-shared-backup-metadata-with-facebook/ After a bit of a hullabaloo over their new privacy policy I checked their site and they're doing i…",
+        "evidenceUrls": [
+          "https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b"
+        ]
+      }
+    ],
+    "review": {
+      "status": "not-configured",
+      "issues": [],
+      "reviewedAt": "2026-12-01T21:25:18.542Z"
+    },
+    "generatedAt": "2026-12-01T21:25:18.542Z"
+  },
+  "indexable": true
+}

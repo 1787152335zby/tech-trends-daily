@@ -34,7 +34,7 @@
     "solid-js",
     "preact",
     "storybook",
-    "vue"
+    "lucide-react"
   ],
   "tags": [
     "components",
