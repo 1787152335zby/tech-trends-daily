@@ -31,8 +31,8 @@
     "category": "ai-ml"
   },
   "relatedSlugs": [
-    "ai",
     "openai",
+    "ai",
     "langchain",
     "port-of-the-typescript-compiler-checker-and-lsp-to-rust-by-50000676"
   ],
