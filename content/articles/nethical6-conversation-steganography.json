@@ -29,10 +29,10 @@
     "category": "backend"
   },
   "relatedSlugs": [
-    "mobai-app-simslim",
     "charles-0509-grok-register",
     "steelbrain-metal2vulkan",
-    "shiroryu9-community-ops-kit"
+    "shiroryu9-community-ops-kit",
+    "evokoa-pgcontext"
   ],
   "tags": [
     "llm-tools",
