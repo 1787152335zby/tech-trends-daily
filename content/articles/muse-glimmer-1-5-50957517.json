@@ -1,0 +1,169 @@
+{
+  "slug": "muse-glimmer-1-5-50957517",
+  "title": "Muse Glimmer 1.5: Context, Claims, and Sources",
+  "description": "Muse Glimmer 1.5 — Muse Glimmer 1.5 is our strongest local open model: a 30B model with best-in-class agentic and coding performan… Read the context, source, and verification questions.",
+  "category": "tools",
+  "type": "trend",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "sourceData": {
+    "id": "hn-50957517",
+    "name": "Muse Glimmer 1.5",
+    "fullName": "hn:muse-glimmer-1-5",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "description": "Muse Glimmer 1.5",
+    "language": "Various",
+    "stars": 522,
+    "starsGrowth": 522,
+    "forks": 0,
+    "openIssues": 0,
+    "topics": [],
+    "license": "N/A",
+    "createdAt": "2026-12-18T21:24:54.000Z",
+    "updatedAt": "2026-12-18T21:24:54.000Z",
+    "homepage": "https://dev.meta.ai/models/muse-glimmer",
+    "source": "hackernews",
+    "category": "tools"
+  },
+  "relatedSlugs": [
+    "muse-ember-our-smallest-most-efficient-model-50429024",
+    "new-versions-of-cockroachdb-are-going-to-be-closed-source-50957123",
+    "goodbye-electron-native-desktop-and-web-on-rune-50936753",
+    "nomodem-lte-on-a-5-esp32-s3-no-modem-chip-no-sim-card-50947421"
+  ],
+  "tags": [],
+  "bodyHtml": "<p class=\"article-dek\"><strong>A concise reading guide to the original source, the discussion's attention signal, and the claims that still need verification.</strong></p>\n<h2>The short version</h2>\n<p>Muse Glimmer 1.5 is our strongest local open model: a 30B model with best-in-class agentic and coding performance for its size, built to run on your machine.</p>\n<h2>Why it drew attention</h2>\n<p>The collected source record shows 522 points, 165 comments, and published 2026-12-18.</p>\n<p>Points and comments measure interest at one moment; they do not verify the linked article or settle the debate.</p>\n<h2>What to question</h2>\n<p>Identify the author's central claim, then look for primary documents, reproducible evidence, corrections, and important missing context.</p>\n<p>Distinguish statements in the original article from interpretations added in the comment thread.</p>\n<h2>Read it in this order</h2>\n<p>Open the linked source first and note its evidence. Then read the Hacker News comments for counterexamples, corrections, and additional references. Recheck any important conclusion against a primary source.</p>\n<h2>Bottom line</h2>\n<p>This discussion is useful as a map of questions and reactions, not as independent proof. The most reliable takeaway comes from comparing Muse Glimmer 1.5 with the primary evidence it cites.</p>\n<h2>Read the original discussion</h2>\n<p>Open the original source, look for primary evidence, and consider corrections or later developments. Community voting provides context but does not verify a story's claims.</p>\n<h2>At a glance</h2>\n<div class=\"stats-box\">\n  <div class=\"stat\"><span class=\"stat-value\">▲ 522</span><span class=\"stat-label\">Hacker News Points</span></div>\n  <div class=\"stat\"><span class=\"stat-value\">💬 165</span><span class=\"stat-label\">Comments at collection</span></div>\n</div>\n<p>Hacker News points are a time-specific attention signal, not a software adoption metric.</p>\n<h2>Sources and methodology</h2>\n<p>This guide uses public records collected on 2026-12-19. Source completeness is <strong>High</strong>; this label is not a product rating.</p>\n<details class=\"evidence-details\">\n<summary>View the supporting source data</summary>\n<ul>\n  <li>\n    <strong>Comments at collection:</strong> 165\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50957517.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Points at collection:</strong> 522\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50957517.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Author:</strong> giancarlostoro\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50957517.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Discussion text:</strong> https:&amp;#x2F;&amp;#x2F;huggingface.co&amp;#x2F;meta-models&amp;#x2F;Muse-Glimmer-1.5-30B\n    — <a href=\"https://news.ycombinator.com/item?id=50957517\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Hacker News item:</strong> 51.0M\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50957517.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Published:</strong> 2026-12-18\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/50957517.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Story title:</strong> Muse Glimmer 1.5\n    — <a href=\"https://news.ycombinator.com/item?id=50957517\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Original source summary:</strong> Muse Glimmer 1.5 is our strongest local open model: a 30B model with best-in-class agentic and coding performance for its size, built to run on your machine.\n    — <a href=\"https://dev.meta.ai/models/muse-glimmer\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n</ul>\n<h3>Evidence limitations</h3>\n<ul>\n  <li>Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.</li>\n  <li>Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed.</li>\n</ul>\n</details>\n<p><em>Data note:</em> This automated workflow updated the guide on 2026-12-19 from public Hacker News story records. Metrics can change after collection. No independent product testing or endorsement is claimed.</p>",
+  "evidence": {
+    "sourceId": "hn-50957517",
+    "fetchedAt": "2026-12-19T09:23:25.318Z",
+    "score": 100,
+    "officialUrls": [
+      "https://news.ycombinator.com/item?id=50957517",
+      "https://hacker-news.firebaseio.com/v0/item/50957517.json",
+      "https://dev.meta.ai/models/muse-glimmer"
+    ],
+    "items": [
+      {
+        "label": "Comments at collection",
+        "value": "165",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50957517.json",
+        "observedAt": "2026-12-19T09:23:25.318Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Points at collection",
+        "value": "522",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50957517.json",
+        "observedAt": "2026-12-19T09:23:25.318Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Author",
+        "value": "giancarlostoro",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50957517.json",
+        "observedAt": "2026-12-19T09:23:25.318Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Discussion text",
+        "value": "https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B",
+        "url": "https://news.ycombinator.com/item?id=50957517",
+        "observedAt": "2026-12-19T09:23:25.318Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Hacker News item",
+        "value": "50957517",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50957517.json",
+        "observedAt": "2026-12-19T09:23:25.318Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-18T21:24:54.000Z",
+        "url": "https://hacker-news.firebaseio.com/v0/item/50957517.json",
+        "observedAt": "2026-12-19T09:23:25.318Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Story title",
+        "value": "Muse Glimmer 1.5",
+        "url": "https://news.ycombinator.com/item?id=50957517",
+        "observedAt": "2026-12-19T09:23:25.318Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Original source summary",
+        "value": "Muse Glimmer 1.5 is our strongest local open model: a 30B model with best-in-class agentic and coding performance for its size, built to run on your machine.",
+        "url": "https://dev.meta.ai/models/muse-glimmer",
+        "observedAt": "2026-12-19T09:23:25.318Z",
+        "kind": "documentation"
+      }
+    ],
+    "warnings": [
+      "Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.",
+      "Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed."
+    ]
+  },
+  "editorial": {
+    "mode": "deterministic",
+    "qualityScore": 92,
+    "claims": [
+      {
+        "text": "Comments at collection: 165 (observed 2026-12-19)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50957517.json"
+        ]
+      },
+      {
+        "text": "Points at collection: 522 (observed 2026-12-19)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50957517.json"
+        ]
+      },
+      {
+        "text": "Author: giancarlostoro (observed 2026-12-19)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50957517.json"
+        ]
+      },
+      {
+        "text": "Discussion text: https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B (observed 2026-12-19)",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=50957517"
+        ]
+      },
+      {
+        "text": "Hacker News item: 50957517 (observed 2026-12-19)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50957517.json"
+        ]
+      },
+      {
+        "text": "Published: 2026-12-18T21:24:54.000Z (observed 2026-12-19)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/50957517.json"
+        ]
+      },
+      {
+        "text": "Story title: Muse Glimmer 1.5 (observed 2026-12-19)",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=50957517"
+        ]
+      },
+      {
+        "text": "Original source summary: Muse Glimmer 1.5 is our strongest local open model: a 30B model with best-in-class agentic and coding performance for its size, built to run on your machine. (observed 2026-12-19)",
+        "evidenceUrls": [
+          "https://dev.meta.ai/models/muse-glimmer"
+        ]
+      }
+    ],
+    "review": {
+      "status": "not-configured",
+      "issues": [],
+      "reviewedAt": "2026-12-19T09:23:25.318Z"
+    },
+    "generatedAt": "2026-12-19T09:23:25.318Z"
+  },
+  "indexable": true
+}
