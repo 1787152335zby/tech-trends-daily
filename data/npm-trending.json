@@ -6,10 +6,10 @@
     "url": "https://www.npmjs.com/package/zod",
     "description": "TypeScript-first schema declaration and validation library with static type inference",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 526849838,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 44624,
+    "starsGrowth": 523844903,
+    "forks": 2486,
+    "openIssues": 164,
     "topics": [
       "typescript",
       "schema",
@@ -18,8 +18,8 @@
       "inference"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:07.770Z",
-    "updatedAt": "2026-12-19T09:23:07.770Z",
+    "createdAt": "2026-12-20T09:31:30.109Z",
+    "updatedAt": "2026-12-20T09:31:30.109Z",
     "homepage": "https://zod.dev",
     "source": "npm",
     "category": "language"
@@ -31,10 +31,10 @@
     "url": "https://www.npmjs.com/package/typescript",
     "description": "TypeScript is a language for application scale JavaScript development",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 495005135,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 112103,
+    "starsGrowth": 492630025,
+    "forks": 13984,
+    "openIssues": 5386,
     "topics": [
       "TypeScript",
       "Microsoft",
@@ -43,8 +43,8 @@
       "javascript"
     ],
     "license": "Apache-2.0",
-    "createdAt": "2026-12-19T09:23:05.987Z",
-    "updatedAt": "2026-12-19T09:23:05.987Z",
+    "createdAt": "2026-12-20T09:31:27.411Z",
+    "updatedAt": "2026-12-20T09:31:27.411Z",
     "homepage": "https://www.typescriptlang.org/",
     "source": "npm",
     "category": "language"
@@ -56,14 +56,14 @@
     "url": "https://www.npmjs.com/package/esbuild",
     "description": "An extremely fast JavaScript and CSS bundler and minifier.",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 477625023,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 40265,
+    "starsGrowth": 472485679,
+    "forks": 1509,
+    "openIssues": 762,
     "topics": [],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:06.254Z",
-    "updatedAt": "2026-12-19T09:23:06.254Z",
+    "createdAt": "2026-12-20T09:31:27.808Z",
+    "updatedAt": "2026-12-20T09:31:27.808Z",
     "homepage": "https://github.com/evanw/esbuild#readme",
     "source": "npm",
     "category": "tools"
@@ -76,7 +76,7 @@
     "description": "Fast, disk space efficient package manager",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 395741714,
+    "starsGrowth": 391281965,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -85,8 +85,8 @@
       "rust"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:11.451Z",
-    "updatedAt": "2026-12-19T09:23:11.451Z",
+    "createdAt": "2026-12-20T09:31:34.729Z",
+    "updatedAt": "2026-12-20T09:31:34.729Z",
     "homepage": "https://pnpm.io",
     "source": "npm",
     "category": "tools"
@@ -98,10 +98,10 @@
     "url": "https://www.npmjs.com/package/vite",
     "description": "Native-ESM powered web dev build tool",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 323233691,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 84571,
+    "starsGrowth": 322261077,
+    "forks": 9378,
+    "openIssues": 896,
     "topics": [
       "build-tool",
       "dev-server",
@@ -111,8 +111,8 @@
       "vite"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:06.548Z",
-    "updatedAt": "2026-12-19T09:23:06.548Z",
+    "createdAt": "2026-12-20T09:31:28.206Z",
+    "updatedAt": "2026-12-20T09:31:28.206Z",
     "homepage": "https://vite.dev",
     "source": "npm",
     "category": "frontend"
@@ -124,16 +124,16 @@
     "url": "https://www.npmjs.com/package/react",
     "description": "React is a JavaScript library for building user interfaces.",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 298903560,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 251538,
+    "starsGrowth": 297588376,
+    "forks": 51922,
+    "openIssues": 1735,
     "topics": [
       "react"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:02.041Z",
-    "updatedAt": "2026-12-19T09:23:02.041Z",
+    "createdAt": "2026-12-20T09:31:20.959Z",
+    "updatedAt": "2026-12-20T09:31:20.960Z",
     "homepage": "https://react.dev/",
     "source": "npm",
     "category": "frontend"
@@ -145,10 +145,10 @@
     "url": "https://www.npmjs.com/package/express",
     "description": "Fast, unopinionated, minimalist web framework",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 227725750,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 69804,
+    "starsGrowth": 225677090,
+    "forks": 25792,
+    "openIssues": 271,
     "topics": [
       "express",
       "framework",
@@ -162,8 +162,8 @@
       "api"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:04.883Z",
-    "updatedAt": "2026-12-19T09:23:04.883Z",
+    "createdAt": "2026-12-20T09:31:25.424Z",
+    "updatedAt": "2026-12-20T09:31:25.424Z",
     "homepage": "https://expressjs.com/",
     "source": "npm",
     "category": "backend"
@@ -176,7 +176,7 @@
     "description": "Next generation testing framework powered by Vite",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 211202342,
+    "starsGrowth": 209901245,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -186,28 +186,9 @@
       "jest"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:09.719Z",
-    "updatedAt": "2026-12-19T09:23:09.719Z",
+    "createdAt": "2026-12-20T09:31:32.853Z",
+    "updatedAt": "2026-12-20T09:31:32.853Z",
     "homepage": "https://vitest.dev",
-    "source": "npm",
-    "category": "tools"
-  },
-  {
-    "id": "npm-tailwindcss",
-    "name": "tailwindcss",
-    "fullName": "npm:tailwindcss",
-    "url": "https://www.npmjs.com/package/tailwindcss",
-    "description": "A utility-first CSS framework for rapidly building custom user interfaces.",
-    "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 203439061,
-    "forks": 0,
-    "openIssues": 0,
-    "topics": [],
-    "license": "MIT",
-    "createdAt": "2026-12-19T09:23:04.080Z",
-    "updatedAt": "2026-12-19T09:23:04.080Z",
-    "homepage": "https://tailwindcss.com",
     "source": "npm",
     "category": "tools"
   },
@@ -219,14 +200,33 @@
     "description": "A high-level API to automate web browsers",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 202625539,
+    "starsGrowth": 201167894,
     "forks": 0,
     "openIssues": 0,
     "topics": [],
     "license": "Apache-2.0",
-    "createdAt": "2026-12-19T09:23:09.388Z",
-    "updatedAt": "2026-12-19T09:23:09.388Z",
+    "createdAt": "2026-12-20T09:31:32.618Z",
+    "updatedAt": "2026-12-20T09:31:32.618Z",
     "homepage": "https://playwright.dev",
+    "source": "npm",
+    "category": "tools"
+  },
+  {
+    "id": "npm-tailwindcss",
+    "name": "tailwindcss",
+    "fullName": "npm:tailwindcss",
+    "url": "https://www.npmjs.com/package/tailwindcss",
+    "description": "A utility-first CSS framework for rapidly building custom user interfaces.",
+    "language": "JavaScript/TypeScript",
+    "stars": 99214,
+    "starsGrowth": 201148445,
+    "forks": 5823,
+    "openIssues": 151,
+    "topics": [],
+    "license": "MIT",
+    "createdAt": "2026-12-20T09:31:23.901Z",
+    "updatedAt": "2026-12-20T09:31:23.901Z",
+    "homepage": "https://tailwindcss.com",
     "source": "npm",
     "category": "tools"
   },
@@ -237,10 +237,10 @@
     "url": "https://www.npmjs.com/package/tsx",
     "description": "TypeScript Execute (tsx): Node.js enhanced with esbuild to run TypeScript & ESM files",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 160696992,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 12285,
+    "starsGrowth": 159242206,
+    "forks": 296,
+    "openIssues": 129,
     "topics": [
       "cli",
       "runtime",
@@ -252,8 +252,8 @@
       "typescript runner"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:07.089Z",
-    "updatedAt": "2026-12-19T09:23:07.089Z",
+    "createdAt": "2026-12-20T09:31:29.114Z",
+    "updatedAt": "2026-12-20T09:31:29.114Z",
     "homepage": "https://tsx.hirok.io",
     "source": "npm",
     "category": "language"
@@ -265,10 +265,10 @@
     "url": "https://www.npmjs.com/package/hono",
     "description": "Web framework built on Web Standards",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 128548072,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 33477,
+    "starsGrowth": 127081947,
+    "forks": 1628,
+    "openIssues": 408,
     "topics": [
       "hono",
       "web",
@@ -287,8 +287,8 @@
       "nodejs"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:05.405Z",
-    "updatedAt": "2026-12-19T09:23:05.405Z",
+    "createdAt": "2026-12-20T09:31:26.307Z",
+    "updatedAt": "2026-12-20T09:31:26.307Z",
     "homepage": "https://hono.dev",
     "source": "npm",
     "category": "backend"
@@ -301,7 +301,7 @@
     "description": "Web framework built on Web Standards",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 128548072,
+    "starsGrowth": 127081947,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -322,8 +322,8 @@
       "nodejs"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:11.855Z",
-    "updatedAt": "2026-12-19T09:23:11.855Z",
+    "createdAt": "2026-12-20T09:31:35.121Z",
+    "updatedAt": "2026-12-20T09:31:35.121Z",
     "homepage": "https://hono.dev",
     "source": "npm",
     "category": "backend"
@@ -336,7 +336,7 @@
     "description": "The React Framework",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 96620915,
+    "starsGrowth": 95722617,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -352,8 +352,8 @@
       "vercel"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:02.360Z",
-    "updatedAt": "2026-12-19T09:23:02.360Z",
+    "createdAt": "2026-12-20T09:31:21.405Z",
+    "updatedAt": "2026-12-20T09:31:21.405Z",
     "homepage": "https://nextjs.org",
     "source": "npm",
     "category": "frontend"
@@ -366,13 +366,13 @@
     "description": "The official TypeScript library for the OpenAI API",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 68611694,
+    "starsGrowth": 67305144,
     "forks": 0,
     "openIssues": 0,
     "topics": [],
     "license": "Apache-2.0",
-    "createdAt": "2026-12-19T09:23:10.573Z",
-    "updatedAt": "2026-12-19T09:23:10.573Z",
+    "createdAt": "2026-12-20T09:31:33.665Z",
+    "updatedAt": "2026-12-20T09:31:33.665Z",
     "homepage": "https://github.com/openai/openai-node#readme",
     "source": "npm",
     "category": "ai-ml"
@@ -384,10 +384,10 @@
     "url": "https://www.npmjs.com/package/preact",
     "description": "Fast 4kb React-compatible Virtual DOM library.",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 65172221,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 39055,
+    "starsGrowth": 64570156,
+    "forks": 2184,
+    "openIssues": 50,
     "topics": [
       "preact",
       "react",
@@ -401,8 +401,8 @@
       "framework"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:03.787Z",
-    "updatedAt": "2026-12-19T09:23:03.787Z",
+    "createdAt": "2026-12-20T09:31:23.497Z",
+    "updatedAt": "2026-12-20T09:31:23.497Z",
     "homepage": "https://preactjs.com",
     "source": "npm",
     "category": "frontend"
@@ -415,7 +415,7 @@
     "description": "The missing standard library for TypeScript, for writing production-grade software.",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 58012156,
+    "starsGrowth": 56575675,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -425,8 +425,8 @@
       "observability"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:12.347Z",
-    "updatedAt": "2026-12-19T09:23:12.347Z",
+    "createdAt": "2026-12-20T09:31:35.640Z",
+    "updatedAt": "2026-12-20T09:31:35.640Z",
     "homepage": "https://effect.website",
     "source": "npm",
     "category": "language"
@@ -438,10 +438,10 @@
     "url": "https://www.npmjs.com/package/drizzle-orm",
     "description": "Drizzle ORM package for SQL databases",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 56070526,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 36612,
+    "starsGrowth": 55585417,
+    "forks": 1862,
+    "openIssues": 2103,
     "topics": [
       "drizzle",
       "orm",
@@ -458,8 +458,8 @@
       "drizzle-orm"
     ],
     "license": "Apache-2.0",
-    "createdAt": "2026-12-19T09:23:08.855Z",
-    "updatedAt": "2026-12-19T09:23:08.856Z",
+    "createdAt": "2026-12-20T09:31:31.861Z",
+    "updatedAt": "2026-12-20T09:31:31.861Z",
     "homepage": "https://orm.drizzle.team",
     "source": "npm",
     "category": "database"
@@ -471,14 +471,14 @@
     "url": "https://www.npmjs.com/package/turbo",
     "description": "Turborepo is the build system for coding agents.",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 52492480,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 31491,
+    "starsGrowth": 51780514,
+    "forks": 2524,
+    "openIssues": 22,
     "topics": [],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:06.847Z",
-    "updatedAt": "2026-12-19T09:23:06.847Z",
+    "createdAt": "2026-12-20T09:31:28.684Z",
+    "updatedAt": "2026-12-20T09:31:28.684Z",
     "homepage": "https://turborepo.dev",
     "source": "npm",
     "category": "tools"
@@ -491,7 +491,7 @@
     "description": "The TypeScript AI library by Vercel. Type-safe text, streaming, structured outputs, tool calling, agents, embeddings, images, audio, and video for any model via Vercel AI Gateway or direct provider packages.",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 51690329,
+    "starsGrowth": 51585301,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -532,8 +532,8 @@
       "grok"
     ],
     "license": "Apache-2.0",
-    "createdAt": "2026-12-19T09:23:10.841Z",
-    "updatedAt": "2026-12-19T09:23:10.842Z",
+    "createdAt": "2026-12-20T09:31:33.969Z",
+    "updatedAt": "2026-12-20T09:31:33.969Z",
     "homepage": "https://ai-sdk.dev/docs",
     "source": "npm",
     "category": "ai-ml"
@@ -546,7 +546,7 @@
     "description": "Storybook: Develop, document, and test UI components in isolation",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 43183547,
+    "starsGrowth": 42939045,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -567,8 +567,8 @@
       "web-components"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:10.005Z",
-    "updatedAt": "2026-12-19T09:23:10.005Z",
+    "createdAt": "2026-12-20T09:31:33.088Z",
+    "updatedAt": "2026-12-20T09:31:33.088Z",
     "homepage": "https://storybook.js.org",
     "source": "npm",
     "category": "frontend"
@@ -580,10 +580,10 @@
     "url": "https://www.npmjs.com/package/valibot",
     "description": "The modular and type safe schema library for validating structural data",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 41132734,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 9178,
+    "starsGrowth": 40844991,
+    "forks": 465,
+    "openIssues": 240,
     "topics": [
       "modular",
       "typescript",
@@ -599,8 +599,8 @@
       "standard-schema"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:08.039Z",
-    "updatedAt": "2026-12-19T09:23:08.039Z",
+    "createdAt": "2026-12-20T09:31:30.562Z",
+    "updatedAt": "2026-12-20T09:31:30.562Z",
     "homepage": "https://valibot.dev",
     "source": "npm",
     "category": "language"
@@ -613,7 +613,7 @@
     "description": "Type safe SQL query builder",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 33464967,
+    "starsGrowth": 32950335,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -634,8 +634,8 @@
       "plugins"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:09.149Z",
-    "updatedAt": "2026-12-19T09:23:09.150Z",
+    "createdAt": "2026-12-20T09:31:32.325Z",
+    "updatedAt": "2026-12-20T09:31:32.325Z",
     "homepage": "https://kysely.dev",
     "source": "npm",
     "category": "backend"
@@ -647,14 +647,14 @@
     "url": "https://www.npmjs.com/package/radix-ui",
     "description": "",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 31355937,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 19844,
+    "starsGrowth": 31334919,
+    "forks": 1389,
+    "openIssues": 199,
     "topics": [],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:04.581Z",
-    "updatedAt": "2026-12-19T09:23:04.581Z",
+    "createdAt": "2026-12-20T09:31:25.021Z",
+    "updatedAt": "2026-12-20T09:31:25.021Z",
     "homepage": "https://radix-ui.com/primitives",
     "source": "npm",
     "category": "frontend"
@@ -666,16 +666,16 @@
     "url": "https://www.npmjs.com/package/vue",
     "description": "The progressive JavaScript framework for building modern web UI.",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 28913973,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 55290,
+    "starsGrowth": 29226817,
+    "forks": 9335,
+    "openIssues": 961,
     "topics": [
       "vue"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:02.636Z",
-    "updatedAt": "2026-12-19T09:23:02.636Z",
+    "createdAt": "2026-12-20T09:31:21.654Z",
+    "updatedAt": "2026-12-20T09:31:21.654Z",
     "homepage": "https://vuejs.org/",
     "source": "npm",
     "category": "frontend"
@@ -687,10 +687,10 @@
     "url": "https://www.npmjs.com/package/prisma",
     "description": "The Prisma CLI: one binary for the ORM, Composer, and the Prisma Developer Platform.",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 27416056,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 26,
+    "starsGrowth": 26990367,
+    "forks": 5,
+    "openIssues": 50,
     "topics": [
       "prisma",
       "cli",
@@ -699,8 +699,8 @@
       "deployment"
     ],
     "license": "Apache-2.0",
-    "createdAt": "2026-12-19T09:23:08.566Z",
-    "updatedAt": "2026-12-19T09:23:08.566Z",
+    "createdAt": "2026-12-20T09:31:31.467Z",
+    "updatedAt": "2026-12-20T09:31:31.467Z",
     "homepage": "https://github.com/prisma/prisma-cli#readme",
     "source": "npm",
     "category": "database"
@@ -712,10 +712,10 @@
     "url": "https://www.npmjs.com/package/fastify",
     "description": "Fast and low overhead web framework, for Node.js",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 25938432,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 37537,
+    "starsGrowth": 25825995,
+    "forks": 3158,
+    "openIssues": 256,
     "topics": [
       "web",
       "framework",
@@ -725,8 +725,8 @@
       "api"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:05.162Z",
-    "updatedAt": "2026-12-19T09:23:05.162Z",
+    "createdAt": "2026-12-20T09:31:25.888Z",
+    "updatedAt": "2026-12-20T09:31:25.888Z",
     "homepage": "https://fastify.dev/",
     "source": "npm",
     "category": "backend"
@@ -738,17 +738,17 @@
     "url": "https://www.npmjs.com/package/typebox",
     "description": "Json Schema Type Builder with Static Type Resolution for TypeScript",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 18595615,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 7048,
+    "starsGrowth": 18231593,
+    "forks": 229,
+    "openIssues": 6,
     "topics": [
       "typescript",
       "jsonschema"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:08.275Z",
-    "updatedAt": "2026-12-19T09:23:08.275Z",
+    "createdAt": "2026-12-20T09:31:31.011Z",
+    "updatedAt": "2026-12-20T09:31:31.011Z",
     "homepage": "https://github.com/sinclairzx81/typebox#readme",
     "source": "npm",
     "category": "language"
@@ -760,10 +760,10 @@
     "url": "https://www.npmjs.com/package/solid-js",
     "description": "Reactive JavaScript library for building user interfaces. Compiles JSX to real DOM with fine-grained signal-based updates — no virtual DOM.",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 14293602,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 37135,
+    "starsGrowth": 14185242,
+    "forks": 1247,
+    "openIssues": 64,
     "topics": [
       "solid",
       "solidjs",
@@ -775,8 +775,8 @@
       "tanstack-intent"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:03.405Z",
-    "updatedAt": "2026-12-19T09:23:03.405Z",
+    "createdAt": "2026-12-20T09:31:23.039Z",
+    "updatedAt": "2026-12-20T09:31:23.039Z",
     "homepage": "https://solidjs.com",
     "source": "npm",
     "category": "frontend"
@@ -788,14 +788,14 @@
     "url": "https://www.npmjs.com/package/astro",
     "description": "Astro is a modern site builder with web best practices, performance, and DX front-of-mind.",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 14205881,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 64737,
+    "starsGrowth": 14177334,
+    "forks": 4006,
+    "openIssues": 118,
     "topics": [],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:03.137Z",
-    "updatedAt": "2026-12-19T09:23:03.137Z",
+    "createdAt": "2026-12-20T09:31:22.617Z",
+    "updatedAt": "2026-12-20T09:31:22.617Z",
     "homepage": "https://astro.build",
     "source": "npm",
     "category": "tools"
@@ -807,14 +807,14 @@
     "url": "https://www.npmjs.com/package/tsup",
     "description": "Bundle your TypeScript library with no config, powered by esbuild",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 13953356,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 11401,
+    "starsGrowth": 13639969,
+    "forks": 280,
+    "openIssues": 403,
     "topics": [],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:07.425Z",
-    "updatedAt": "2026-12-19T09:23:07.425Z",
+    "createdAt": "2026-12-20T09:31:29.638Z",
+    "updatedAt": "2026-12-20T09:31:29.638Z",
     "homepage": "https://tsup.egoist.dev/",
     "source": "npm",
     "category": "tools"
@@ -826,10 +826,10 @@
     "url": "https://www.npmjs.com/package/svelte",
     "description": "Cybernetically enhanced web apps",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 11676350,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 90279,
+    "starsGrowth": 11713801,
+    "forks": 5510,
+    "openIssues": 928,
     "topics": [
       "svelte",
       "UI",
@@ -838,8 +838,8 @@
       "templating"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:02.902Z",
-    "updatedAt": "2026-12-19T09:23:02.902Z",
+    "createdAt": "2026-12-20T09:31:22.179Z",
+    "updatedAt": "2026-12-20T09:31:22.179Z",
     "homepage": "https://svelte.dev",
     "source": "npm",
     "category": "frontend"
@@ -852,7 +852,7 @@
     "description": "Bun is a fast all-in-one JavaScript runtime.",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 7551039,
+    "starsGrowth": 7440561,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -866,8 +866,8 @@
       "typescript"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:11.212Z",
-    "updatedAt": "2026-12-19T09:23:11.212Z",
+    "createdAt": "2026-12-20T09:31:34.498Z",
+    "updatedAt": "2026-12-20T09:31:34.498Z",
     "homepage": "https://bun.com",
     "source": "npm",
     "category": "language"
@@ -880,7 +880,7 @@
     "description": "Typescript bindings for langchain",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 4644906,
+    "starsGrowth": 4343202,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -898,8 +898,8 @@
       "vectorstores"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:10.295Z",
-    "updatedAt": "2026-12-19T09:23:10.295Z",
+    "createdAt": "2026-12-20T09:31:33.383Z",
+    "updatedAt": "2026-12-20T09:31:33.383Z",
     "homepage": "https://github.com/langchain-ai/langchainjs/tree/main/libs/langchain/",
     "source": "npm",
     "category": "ai-ml"
@@ -911,10 +911,10 @@
     "url": "https://www.npmjs.com/package/elysia",
     "description": "Ergonomic Framework for Human",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 2448773,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 19504,
+    "starsGrowth": 2440512,
+    "forks": 641,
+    "openIssues": 434,
     "topics": [
       "bun",
       "http",
@@ -922,8 +922,8 @@
       "server"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:05.755Z",
-    "updatedAt": "2026-12-19T09:23:05.755Z",
+    "createdAt": "2026-12-20T09:31:26.992Z",
+    "updatedAt": "2026-12-20T09:31:26.992Z",
     "homepage": "https://github.com/elysiajs/elysia",
     "source": "npm",
     "category": "backend"
@@ -936,7 +936,7 @@
     "description": "Ergonomic Framework for Human",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 2448773,
+    "starsGrowth": 2440512,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -946,8 +946,8 @@
       "server"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:12.087Z",
-    "updatedAt": "2026-12-19T09:23:12.087Z",
+    "createdAt": "2026-12-20T09:31:35.353Z",
+    "updatedAt": "2026-12-20T09:31:35.353Z",
     "homepage": "https://github.com/elysiajs/elysia",
     "source": "npm",
     "category": "backend"
@@ -960,7 +960,7 @@
     "description": "A JavaScript interface for chroma",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 297118,
+    "starsGrowth": 297428,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -970,8 +970,8 @@
       "vector"
     ],
     "license": "Apache-2.0",
-    "createdAt": "2026-12-19T09:23:11.136Z",
-    "updatedAt": "2026-12-19T09:23:11.136Z",
+    "createdAt": "2026-12-20T09:31:34.423Z",
+    "updatedAt": "2026-12-20T09:31:34.423Z",
     "homepage": "",
     "source": "npm",
     "category": "ai-ml"
@@ -983,10 +983,10 @@
     "url": "https://www.npmjs.com/package/shadcn-ui",
     "description": "Add components to your apps.",
     "language": "JavaScript/TypeScript",
-    "stars": 0,
-    "starsGrowth": 185607,
-    "forks": 0,
-    "openIssues": 0,
+    "stars": 131076,
+    "starsGrowth": 187172,
+    "forks": 11128,
+    "openIssues": 1817,
     "topics": [
       "components",
       "ui",
@@ -994,8 +994,8 @@
       "shadcn"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:04.347Z",
-    "updatedAt": "2026-12-19T09:23:04.347Z",
+    "createdAt": "2026-12-20T09:31:24.403Z",
+    "updatedAt": "2026-12-20T09:31:24.403Z",
     "homepage": "https://github.com/shadcn/ui#readme",
     "source": "npm",
     "category": "frontend"
@@ -1008,7 +1008,7 @@
     "description": "web framework",
     "language": "JavaScript/TypeScript",
     "stars": 0,
-    "starsGrowth": 19653,
+    "starsGrowth": 29642,
     "forks": 0,
     "openIssues": 0,
     "topics": [
@@ -1016,8 +1016,8 @@
       "framework"
     ],
     "license": "ISC",
-    "createdAt": "2026-12-19T09:23:05.709Z",
-    "updatedAt": "2026-12-19T09:23:05.709Z",
+    "createdAt": "2026-12-20T09:31:26.925Z",
+    "updatedAt": "2026-12-20T09:31:26.925Z",
     "homepage": "",
     "source": "npm",
     "category": "tools"
@@ -1039,8 +1039,8 @@
       "functional-programming"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:12.612Z",
-    "updatedAt": "2026-12-19T09:23:12.612Z",
+    "createdAt": "2026-12-20T09:31:35.872Z",
+    "updatedAt": "2026-12-20T09:31:35.872Z",
     "homepage": "https://github.com/gcanti/fp-ts",
     "source": "npm",
     "category": "language"
@@ -1074,8 +1074,8 @@
       "playback"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:12.890Z",
-    "updatedAt": "2026-12-19T09:23:12.890Z",
+    "createdAt": "2026-12-20T09:31:36.155Z",
+    "updatedAt": "2026-12-20T09:31:36.155Z",
     "homepage": "https://sh20raj.github.io/tanstack",
     "source": "npm",
     "category": "frontend"
@@ -1100,8 +1100,8 @@
       "store"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:13.124Z",
-    "updatedAt": "2026-12-19T09:23:13.124Z",
+    "createdAt": "2026-12-20T09:31:36.385Z",
+    "updatedAt": "2026-12-20T09:31:36.385Z",
     "homepage": "https://github.com/pmndrs/zustand",
     "source": "npm",
     "category": "frontend"
@@ -1126,8 +1126,8 @@
       "store"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:13.382Z",
-    "updatedAt": "2026-12-19T09:23:13.383Z",
+    "createdAt": "2026-12-20T09:31:36.705Z",
+    "updatedAt": "2026-12-20T09:31:36.705Z",
     "homepage": "https://github.com/pmndrs/jotai",
     "source": "npm",
     "category": "frontend"
@@ -1153,8 +1153,8 @@
       "store"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:13.650Z",
-    "updatedAt": "2026-12-19T09:23:13.650Z",
+    "createdAt": "2026-12-20T09:31:36.994Z",
+    "updatedAt": "2026-12-20T09:31:36.994Z",
     "homepage": "https://github.com/pmndrs/valtio",
     "source": "npm",
     "category": "frontend"
@@ -1172,8 +1172,8 @@
     "openIssues": 0,
     "topics": [],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:13.914Z",
-    "updatedAt": "2026-12-19T09:23:13.914Z",
+    "createdAt": "2026-12-20T09:31:37.234Z",
+    "updatedAt": "2026-12-20T09:31:37.234Z",
     "homepage": "https://nuxt.com",
     "source": "npm",
     "category": "tools"
@@ -1191,8 +1191,8 @@
     "openIssues": 0,
     "topics": [],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:14.191Z",
-    "updatedAt": "2026-12-19T09:23:14.191Z",
+    "createdAt": "2026-12-20T09:31:37.521Z",
+    "updatedAt": "2026-12-20T09:31:37.521Z",
     "homepage": "https://github.com/remix-run/remix/tree/main/packages/remix#readme",
     "source": "npm",
     "category": "tools"
@@ -1213,8 +1213,8 @@
       "graphql-js"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:14.525Z",
-    "updatedAt": "2026-12-19T09:23:14.525Z",
+    "createdAt": "2026-12-20T09:31:37.888Z",
+    "updatedAt": "2026-12-20T09:31:37.888Z",
     "homepage": "https://github.com/graphql/graphql-js",
     "source": "npm",
     "category": "backend"
@@ -1232,8 +1232,8 @@
     "openIssues": 0,
     "topics": [],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:14.795Z",
-    "updatedAt": "2026-12-19T09:23:14.795Z",
+    "createdAt": "2026-12-20T09:31:38.186Z",
+    "updatedAt": "2026-12-20T09:31:38.186Z",
     "homepage": "https://github.com/apollographql/apollo-tooling",
     "source": "npm",
     "category": "tools"
@@ -1258,8 +1258,8 @@
       "react"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:15.078Z",
-    "updatedAt": "2026-12-19T09:23:15.078Z",
+    "createdAt": "2026-12-20T09:31:38.482Z",
+    "updatedAt": "2026-12-20T09:31:38.482Z",
     "homepage": "https://formidable.com/open-source/urql/docs/",
     "source": "npm",
     "category": "frontend"
@@ -1282,8 +1282,8 @@
       "automation"
     ],
     "license": "Apache-2.0",
-    "createdAt": "2026-12-19T09:23:15.345Z",
-    "updatedAt": "2026-12-19T09:23:15.345Z",
+    "createdAt": "2026-12-20T09:31:38.780Z",
+    "updatedAt": "2026-12-20T09:31:38.780Z",
     "homepage": "https://github.com/puppeteer/puppeteer/tree/main#readme",
     "source": "npm",
     "category": "tools"
@@ -1310,8 +1310,8 @@
       "html"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:15.595Z",
-    "updatedAt": "2026-12-19T09:23:15.595Z",
+    "createdAt": "2026-12-20T09:31:39.056Z",
+    "updatedAt": "2026-12-20T09:31:39.056Z",
     "homepage": "https://cheerio.js.org/",
     "source": "npm",
     "category": "frontend"
@@ -1329,8 +1329,8 @@
     "openIssues": 0,
     "topics": [],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:15.888Z",
-    "updatedAt": "2026-12-19T09:23:15.888Z",
+    "createdAt": "2026-12-20T09:31:39.300Z",
+    "updatedAt": "2026-12-20T09:31:39.300Z",
     "homepage": "",
     "source": "npm",
     "category": "tools"
@@ -1354,8 +1354,8 @@
       "moment"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:15.944Z",
-    "updatedAt": "2026-12-19T09:23:15.944Z",
+    "createdAt": "2026-12-20T09:31:39.369Z",
+    "updatedAt": "2026-12-20T09:31:39.369Z",
     "homepage": "https://day.js.org",
     "source": "npm",
     "category": "tools"
@@ -1376,8 +1376,8 @@
       "immutable"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:16.256Z",
-    "updatedAt": "2026-12-19T09:23:16.256Z",
+    "createdAt": "2026-12-20T09:31:39.660Z",
+    "updatedAt": "2026-12-20T09:31:39.660Z",
     "homepage": "https://github.com/moment/luxon#readme",
     "source": "npm",
     "category": "tools"
@@ -1405,8 +1405,8 @@
       "Font Awesome"
     ],
     "license": "ISC",
-    "createdAt": "2026-12-19T09:23:16.486Z",
-    "updatedAt": "2026-12-19T09:23:16.486Z",
+    "createdAt": "2026-12-20T09:31:39.945Z",
+    "updatedAt": "2026-12-20T09:31:39.945Z",
     "homepage": "https://lucide.dev",
     "source": "npm",
     "category": "frontend"
@@ -1434,8 +1434,8 @@
       "Font Awesome"
     ],
     "license": "ISC",
-    "createdAt": "2026-12-19T09:23:16.761Z",
-    "updatedAt": "2026-12-19T09:23:16.761Z",
+    "createdAt": "2026-12-20T09:31:40.232Z",
+    "updatedAt": "2026-12-20T09:31:40.232Z",
     "homepage": "https://lucide.dev",
     "source": "npm",
     "category": "frontend"
@@ -1455,8 +1455,8 @@
       "expo"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:17.028Z",
-    "updatedAt": "2026-12-19T09:23:17.028Z",
+    "createdAt": "2026-12-20T09:31:40.464Z",
+    "updatedAt": "2026-12-20T09:31:40.464Z",
     "homepage": "https://github.com/expo/expo/tree/main/packages/expo",
     "source": "npm",
     "category": "mobile"
@@ -1483,8 +1483,8 @@
       "mobile-development"
     ],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:17.259Z",
-    "updatedAt": "2026-12-19T09:23:17.259Z",
+    "createdAt": "2026-12-20T09:31:40.802Z",
+    "updatedAt": "2026-12-20T09:31:40.802Z",
     "homepage": "https://reactnative.dev/",
     "source": "npm",
     "category": "frontend"
@@ -1502,8 +1502,8 @@
     "openIssues": 0,
     "topics": [],
     "license": "MIT",
-    "createdAt": "2026-12-19T09:23:17.520Z",
-    "updatedAt": "2026-12-19T09:23:17.520Z",
+    "createdAt": "2026-12-20T09:31:41.094Z",
+    "updatedAt": "2026-12-20T09:31:41.094Z",
     "homepage": "https://github.com/tamagui/tamagui#readme",
     "source": "npm",
     "category": "tools"
