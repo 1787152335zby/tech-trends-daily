@@ -1,0 +1,156 @@
+{
+  "slug": "opus-5-6-passes-opus-5-5-as-most-condescending-model-51030873",
+  "title": "Opus 5.6 passes Opus 5.5 as most condescending model: Context, Claims, and Sources",
+  "description": "Opus 5.6 passes Opus 5.5 as most condescending model — Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending… Read the context, source, and verification question…",
+  "category": "tools",
+  "type": "trend",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "sourceData": {
+    "id": "hn-51030873",
+    "name": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "fullName": "hn:opus-5-6-passes-opus-5-5-as-most-condescending-model",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "description": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "language": "Various",
+    "stars": 481,
+    "starsGrowth": 481,
+    "forks": 0,
+    "openIssues": 0,
+    "topics": [],
+    "license": "N/A",
+    "createdAt": "2026-12-23T23:53:32.000Z",
+    "updatedAt": "2026-12-23T23:53:32.000Z",
+    "homepage": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "source": "hackernews",
+    "category": "tools"
+  },
+  "relatedSlugs": [
+    "muse-ember-our-smallest-most-efficient-model-50429024",
+    "slopcodebench-10-2026-opus-5-5-astra-wins-overall-xhigh-co-50108717",
+    "relic-y2k-is-a-new-model-trained-with-a-knowledge-cutoff-o-50946994",
+    "panthera-ampere-s-cpu-performance-model-50356722"
+  ],
+  "tags": [],
+  "bodyHtml": "<p class=\"article-dek\"><strong>A concise reading guide to the original source, the discussion's attention signal, and the claims that still need verification.</strong></p>\n<h2>The short version</h2>\n<p>Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending! Here’s a chart of leaderboard Elo (y-axis) against condescension Elo (x-axis).</p>\n<h2>Why it drew attention</h2>\n<p>The collected source record shows 481 points, 241 comments, and published 2026-12-23.</p>\n<p>Points and comments measure interest at one moment; they do not verify the linked article or settle the debate.</p>\n<h2>What to question</h2>\n<p>Identify the author's central claim, then look for primary documents, reproducible evidence, corrections, and important missing context.</p>\n<p>Distinguish statements in the original article from interpretations added in the comment thread.</p>\n<h2>Read it in this order</h2>\n<p>Open the linked source first and note its evidence. Then read the Hacker News comments for counterexamples, corrections, and additional references. Recheck any important conclusion against a primary source.</p>\n<h2>Bottom line</h2>\n<p>This discussion is useful as a map of questions and reactions, not as independent proof. The most reliable takeaway comes from comparing Opus 5.6 passes Opus 5.5 as most condescending model with the primary evidence it cites.</p>\n<h2>Read the original discussion</h2>\n<p>Open the original source, look for primary evidence, and consider corrections or later developments. Community voting provides context but does not verify a story's claims.</p>\n<h2>At a glance</h2>\n<div class=\"stats-box\">\n  <div class=\"stat\"><span class=\"stat-value\">▲ 481</span><span class=\"stat-label\">Hacker News Points</span></div>\n  <div class=\"stat\"><span class=\"stat-value\">💬 241</span><span class=\"stat-label\">Comments at collection</span></div>\n</div>\n<p>Hacker News points are a time-specific attention signal, not a software adoption metric.</p>\n<h2>Sources and methodology</h2>\n<p>This guide uses public records collected on 2026-12-24. Source completeness is <strong>High</strong>; this label is not a product rating.</p>\n<details class=\"evidence-details\">\n<summary>View the supporting source data</summary>\n<ul>\n  <li>\n    <strong>Comments at collection:</strong> 241\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51030873.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Points at collection:</strong> 481\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51030873.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Author:</strong> seizethecheese\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51030873.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Hacker News item:</strong> 51.0M\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51030873.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Published:</strong> 2026-12-23\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51030873.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Story title:</strong> Opus 5.6 passes Opus 5.5 as most condescending model\n    — <a href=\"https://news.ycombinator.com/item?id=51030873\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Original source summary:</strong> Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending! Here’s a chart of leaderboard Elo (y-axis) against condescension Elo (x-axis).\n    — <a href=\"https://micjm.com/blog/opus-5.6-most-condescending/\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n</ul>\n<h3>Evidence limitations</h3>\n<ul>\n  <li>Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.</li>\n  <li>Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed.</li>\n</ul>\n</details>\n<p><em>Data note:</em> This automated workflow updated the guide on 2026-12-24 from public Hacker News story records. Metrics can change after collection. No independent product testing or endorsement is claimed.</p>",
+  "evidence": {
+    "sourceId": "hn-51030873",
+    "fetchedAt": "2026-12-24T10:37:07.476Z",
+    "score": 100,
+    "officialUrls": [
+      "https://news.ycombinator.com/item?id=51030873",
+      "https://hacker-news.firebaseio.com/v0/item/51030873.json",
+      "https://micjm.com/blog/opus-5.6-most-condescending/"
+    ],
+    "items": [
+      {
+        "label": "Comments at collection",
+        "value": "241",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51030873.json",
+        "observedAt": "2026-12-24T10:37:07.476Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Points at collection",
+        "value": "481",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51030873.json",
+        "observedAt": "2026-12-24T10:37:07.476Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Author",
+        "value": "seizethecheese",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51030873.json",
+        "observedAt": "2026-12-24T10:37:07.476Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Hacker News item",
+        "value": "51030873",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51030873.json",
+        "observedAt": "2026-12-24T10:37:07.476Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-23T23:53:32.000Z",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51030873.json",
+        "observedAt": "2026-12-24T10:37:07.476Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Story title",
+        "value": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "url": "https://news.ycombinator.com/item?id=51030873",
+        "observedAt": "2026-12-24T10:37:07.476Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Original source summary",
+        "value": "Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending! Here’s a chart of leaderboard Elo (y-axis) against condescension Elo (x-axis).",
+        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+        "observedAt": "2026-12-24T10:37:07.476Z",
+        "kind": "documentation"
+      }
+    ],
+    "warnings": [
+      "Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.",
+      "Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed."
+    ]
+  },
+  "editorial": {
+    "mode": "deterministic",
+    "qualityScore": 92,
+    "claims": [
+      {
+        "text": "Comments at collection: 241 (observed 2026-12-24)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51030873.json"
+        ]
+      },
+      {
+        "text": "Points at collection: 481 (observed 2026-12-24)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51030873.json"
+        ]
+      },
+      {
+        "text": "Author: seizethecheese (observed 2026-12-24)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51030873.json"
+        ]
+      },
+      {
+        "text": "Hacker News item: 51030873 (observed 2026-12-24)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51030873.json"
+        ]
+      },
+      {
+        "text": "Published: 2026-12-23T23:53:32.000Z (observed 2026-12-24)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51030873.json"
+        ]
+      },
+      {
+        "text": "Story title: Opus 5.6 passes Opus 5.5 as most condescending model (observed 2026-12-24)",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=51030873"
+        ]
+      },
+      {
+        "text": "Original source summary: Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending! Here’s a chart of leaderboard Elo (y-axis)…",
+        "evidenceUrls": [
+          "https://micjm.com/blog/opus-5.6-most-condescending/"
+        ]
+      }
+    ],
+    "review": {
+      "status": "not-configured",
+      "issues": [],
+      "reviewedAt": "2026-12-24T10:37:07.476Z"
+    },
+    "generatedAt": "2026-12-24T10:37:07.476Z"
+  },
+  "indexable": true
+}
