@@ -1,0 +1,156 @@
+{
+  "slug": "inference-cooperative-51050669",
+  "title": "Inference Cooperative: Context, Claims, and Sources",
+  "description": "Inference Cooperative — Member-readable documentation for the Inference Cooperative: how to join and use the service, the model catalog… Read the context, source, and verification questions.",
+  "category": "tools",
+  "type": "trend",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "sourceData": {
+    "id": "hn-51050669",
+    "name": "Inference Cooperative",
+    "fullName": "hn:inference-cooperative",
+    "url": "https://docs.inference.coop/",
+    "description": "Inference Cooperative",
+    "language": "Various",
+    "stars": 374,
+    "starsGrowth": 374,
+    "forks": 0,
+    "openIssues": 0,
+    "topics": [],
+    "license": "N/A",
+    "createdAt": "2026-12-25T15:49:54.000Z",
+    "updatedAt": "2026-12-25T15:49:54.000Z",
+    "homepage": "https://docs.inference.coop/",
+    "source": "hackernews",
+    "category": "tools"
+  },
+  "relatedSlugs": [
+    "airllm-70b-inference-with-single-4gb-gpu-49154228",
+    "why-we-write-our-own-c-and-c-inference-engines-49125065",
+    "c-portify-usb-b-to-usb-c-conversion-kit-51047663",
+    "freenet-1-0-51052051"
+  ],
+  "tags": [],
+  "bodyHtml": "<p class=\"article-dek\"><strong>A concise reading guide to the original source, the discussion's attention signal, and the claims that still need verification.</strong></p>\n<h2>The short version</h2>\n<p>Member-readable documentation for the Inference Cooperative: how to join and use the service, the model catalogue, API access, governance and policies.</p>\n<h2>Why it drew attention</h2>\n<p>The collected source record shows 374 points, 125 comments, and published 2026-12-25.</p>\n<p>Points and comments measure interest at one moment; they do not verify the linked article or settle the debate.</p>\n<h2>What to question</h2>\n<p>Identify the author's central claim, then look for primary documents, reproducible evidence, corrections, and important missing context.</p>\n<p>Distinguish statements in the original article from interpretations added in the comment thread.</p>\n<h2>Read it in this order</h2>\n<p>Open the linked source first and note its evidence. Then read the Hacker News comments for counterexamples, corrections, and additional references. Recheck any important conclusion against a primary source.</p>\n<h2>Bottom line</h2>\n<p>This discussion is useful as a map of questions and reactions, not as independent proof. The most reliable takeaway comes from comparing Inference Cooperative with the primary evidence it cites.</p>\n<h2>Read the original discussion</h2>\n<p>Open the original source, look for primary evidence, and consider corrections or later developments. Community voting provides context but does not verify a story's claims.</p>\n<h2>At a glance</h2>\n<div class=\"stats-box\">\n  <div class=\"stat\"><span class=\"stat-value\">▲ 374</span><span class=\"stat-label\">Hacker News Points</span></div>\n  <div class=\"stat\"><span class=\"stat-value\">💬 125</span><span class=\"stat-label\">Comments at collection</span></div>\n</div>\n<p>Hacker News points are a time-specific attention signal, not a software adoption metric.</p>\n<h2>Sources and methodology</h2>\n<p>This guide uses public records collected on 2026-12-26. Source completeness is <strong>High</strong>; this label is not a product rating.</p>\n<details class=\"evidence-details\">\n<summary>View the supporting source data</summary>\n<ul>\n  <li>\n    <strong>Comments at collection:</strong> 125\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51050669.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Points at collection:</strong> 374\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51050669.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Author:</strong> ntnsndr\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51050669.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Hacker News item:</strong> 51.1M\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51050669.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Published:</strong> 2026-12-25\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51050669.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Story title:</strong> Inference Cooperative\n    — <a href=\"https://news.ycombinator.com/item?id=51050669\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Original source summary:</strong> Member-readable documentation for the Inference Cooperative: how to join and use the service, the model catalogue, API access, governance and policies.\n    — <a href=\"https://docs.inference.coop/\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n</ul>\n<h3>Evidence limitations</h3>\n<ul>\n  <li>Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.</li>\n  <li>Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed.</li>\n</ul>\n</details>\n<p><em>Data note:</em> This automated workflow updated the guide on 2026-12-26 from public Hacker News story records. Metrics can change after collection. No independent product testing or endorsement is claimed.</p>",
+  "evidence": {
+    "sourceId": "hn-51050669",
+    "fetchedAt": "2026-12-26T10:15:27.841Z",
+    "score": 100,
+    "officialUrls": [
+      "https://news.ycombinator.com/item?id=51050669",
+      "https://hacker-news.firebaseio.com/v0/item/51050669.json",
+      "https://docs.inference.coop/"
+    ],
+    "items": [
+      {
+        "label": "Comments at collection",
+        "value": "125",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51050669.json",
+        "observedAt": "2026-12-26T10:15:27.841Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Points at collection",
+        "value": "374",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51050669.json",
+        "observedAt": "2026-12-26T10:15:27.841Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Author",
+        "value": "ntnsndr",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51050669.json",
+        "observedAt": "2026-12-26T10:15:27.841Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Hacker News item",
+        "value": "51050669",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51050669.json",
+        "observedAt": "2026-12-26T10:15:27.841Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-25T15:49:54.000Z",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51050669.json",
+        "observedAt": "2026-12-26T10:15:27.841Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Story title",
+        "value": "Inference Cooperative",
+        "url": "https://news.ycombinator.com/item?id=51050669",
+        "observedAt": "2026-12-26T10:15:27.841Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Original source summary",
+        "value": "Member-readable documentation for the Inference Cooperative: how to join and use the service, the model catalogue, API access, governance and policies.",
+        "url": "https://docs.inference.coop/",
+        "observedAt": "2026-12-26T10:15:27.841Z",
+        "kind": "documentation"
+      }
+    ],
+    "warnings": [
+      "Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.",
+      "Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed."
+    ]
+  },
+  "editorial": {
+    "mode": "deterministic",
+    "qualityScore": 92,
+    "claims": [
+      {
+        "text": "Comments at collection: 125 (observed 2026-12-26)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51050669.json"
+        ]
+      },
+      {
+        "text": "Points at collection: 374 (observed 2026-12-26)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51050669.json"
+        ]
+      },
+      {
+        "text": "Author: ntnsndr (observed 2026-12-26)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51050669.json"
+        ]
+      },
+      {
+        "text": "Hacker News item: 51050669 (observed 2026-12-26)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51050669.json"
+        ]
+      },
+      {
+        "text": "Published: 2026-12-25T15:49:54.000Z (observed 2026-12-26)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51050669.json"
+        ]
+      },
+      {
+        "text": "Story title: Inference Cooperative (observed 2026-12-26)",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=51050669"
+        ]
+      },
+      {
+        "text": "Original source summary: Member-readable documentation for the Inference Cooperative: how to join and use the service, the model catalogue, API access, governance and policies. (observed 2026-12-26)",
+        "evidenceUrls": [
+          "https://docs.inference.coop/"
+        ]
+      }
+    ],
+    "review": {
+      "status": "not-configured",
+      "issues": [],
+      "reviewedAt": "2026-12-26T10:15:27.841Z"
+    },
+    "generatedAt": "2026-12-26T10:15:27.841Z"
+  },
+  "indexable": true
+}
