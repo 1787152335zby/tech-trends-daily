@@ -1,0 +1,156 @@
+{
+  "slug": "filling-arbitrary-shapes-with-non-overlapping-procedural-f-51065904",
+  "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns: Context, Claims, and Sources",
+  "description": "Filling arbitrary shapes with non-overlapping procedural floral patterns — Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated… Read the context, source, and ve…",
+  "category": "tools",
+  "type": "trend",
+  "publishedAt": "2026-12-27",
+  "updatedAt": "2026-12-27",
+  "sourceData": {
+    "id": "hn-51065904",
+    "name": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "fullName": "hn:filling-arbitrary-shapes-with-non-overlapping-procedural-floral-patterns",
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "description": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "language": "Various",
+    "stars": 322,
+    "starsGrowth": 322,
+    "forks": 0,
+    "openIssues": 0,
+    "topics": [],
+    "license": "N/A",
+    "createdAt": "2026-12-26T20:01:22.000Z",
+    "updatedAt": "2026-12-26T20:01:22.000Z",
+    "homepage": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "source": "hackernews",
+    "category": "tools"
+  },
+  "relatedSlugs": [
+    "arbitrary-code-execution-in-qubesos-via-copy-to-vm-error-r-49496918",
+    "you-can-t-force-people-to-fix-things-an-interview-with-col-51035138",
+    "roughly-here-finds-where-you-are-from-network-delay-alone-51053815",
+    "c-portify-usb-b-to-usb-c-conversion-kit-51047663"
+  ],
+  "tags": [],
+  "bodyHtml": "<p class=\"article-dek\"><strong>A concise reading guide to the original source, the discussion's attention signal, and the claims that still need verification.</strong></p>\n<h2>The short version</h2>\n<p>Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.</p>\n<h2>Why it drew attention</h2>\n<p>The collected source record shows 322 points, 23 comments, and published 2026-12-26.</p>\n<p>Points and comments measure interest at one moment; they do not verify the linked article or settle the debate.</p>\n<h2>What to question</h2>\n<p>Identify the author's central claim, then look for primary documents, reproducible evidence, corrections, and important missing context.</p>\n<p>Distinguish statements in the original article from interpretations added in the comment thread.</p>\n<h2>Read it in this order</h2>\n<p>Open the linked source first and note its evidence. Then read the Hacker News comments for counterexamples, corrections, and additional references. Recheck any important conclusion against a primary source.</p>\n<h2>Bottom line</h2>\n<p>This discussion is useful as a map of questions and reactions, not as independent proof. The most reliable takeaway comes from comparing Filling arbitrary shapes with non-overlapping procedural floral patterns with the primary evidence it cites.</p>\n<h2>Read the original discussion</h2>\n<p>Open the original source, look for primary evidence, and consider corrections or later developments. Community voting provides context but does not verify a story's claims.</p>\n<h2>At a glance</h2>\n<div class=\"stats-box\">\n  <div class=\"stat\"><span class=\"stat-value\">▲ 322</span><span class=\"stat-label\">Hacker News Points</span></div>\n  <div class=\"stat\"><span class=\"stat-value\">💬 23</span><span class=\"stat-label\">Comments at collection</span></div>\n</div>\n<p>Hacker News points are a time-specific attention signal, not a software adoption metric.</p>\n<h2>Sources and methodology</h2>\n<p>This guide uses public records collected on 2026-12-27. Source completeness is <strong>High</strong>; this label is not a product rating.</p>\n<details class=\"evidence-details\">\n<summary>View the supporting source data</summary>\n<ul>\n  <li>\n    <strong>Comments at collection:</strong> 23\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51065904.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Points at collection:</strong> 322\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51065904.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Author:</strong> ndr\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51065904.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Hacker News item:</strong> 51.1M\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51065904.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Published:</strong> 2026-12-26\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51065904.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Story title:</strong> Filling arbitrary shapes with non-overlapping procedural floral patterns\n    — <a href=\"https://news.ycombinator.com/item?id=51065904\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Original source summary:</strong> Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.\n    — <a href=\"https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n</ul>\n<h3>Evidence limitations</h3>\n<ul>\n  <li>Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.</li>\n  <li>Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed.</li>\n</ul>\n</details>\n<p><em>Data note:</em> This automated workflow updated the guide on 2026-12-27 from public Hacker News story records. Metrics can change after collection. No independent product testing or endorsement is claimed.</p>",
+  "evidence": {
+    "sourceId": "hn-51065904",
+    "fetchedAt": "2026-12-27T10:29:05.940Z",
+    "score": 100,
+    "officialUrls": [
+      "https://news.ycombinator.com/item?id=51065904",
+      "https://hacker-news.firebaseio.com/v0/item/51065904.json",
+      "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+    ],
+    "items": [
+      {
+        "label": "Comments at collection",
+        "value": "23",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51065904.json",
+        "observedAt": "2026-12-27T10:29:05.940Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Points at collection",
+        "value": "322",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51065904.json",
+        "observedAt": "2026-12-27T10:29:05.940Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Author",
+        "value": "ndr",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51065904.json",
+        "observedAt": "2026-12-27T10:29:05.940Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Hacker News item",
+        "value": "51065904",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51065904.json",
+        "observedAt": "2026-12-27T10:29:05.940Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-26T20:01:22.000Z",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51065904.json",
+        "observedAt": "2026-12-27T10:29:05.940Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Story title",
+        "value": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+        "url": "https://news.ycombinator.com/item?id=51065904",
+        "observedAt": "2026-12-27T10:29:05.940Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Original source summary",
+        "value": "Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.",
+        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+        "observedAt": "2026-12-27T10:29:05.940Z",
+        "kind": "documentation"
+      }
+    ],
+    "warnings": [
+      "Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.",
+      "Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed."
+    ]
+  },
+  "editorial": {
+    "mode": "deterministic",
+    "qualityScore": 92,
+    "claims": [
+      {
+        "text": "Comments at collection: 23 (observed 2026-12-27)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51065904.json"
+        ]
+      },
+      {
+        "text": "Points at collection: 322 (observed 2026-12-27)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51065904.json"
+        ]
+      },
+      {
+        "text": "Author: ndr (observed 2026-12-27)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51065904.json"
+        ]
+      },
+      {
+        "text": "Hacker News item: 51065904 (observed 2026-12-27)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51065904.json"
+        ]
+      },
+      {
+        "text": "Published: 2026-12-26T20:01:22.000Z (observed 2026-12-27)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51065904.json"
+        ]
+      },
+      {
+        "text": "Story title: Filling arbitrary shapes with non-overlapping procedural floral patterns (observed 2026-12-27)",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=51065904"
+        ]
+      },
+      {
+        "text": "Original source summary: Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography. (observed 2026-12-27)",
+        "evidenceUrls": [
+          "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/"
+        ]
+      }
+    ],
+    "review": {
+      "status": "not-configured",
+      "issues": [],
+      "reviewedAt": "2026-12-27T10:29:05.940Z"
+    },
+    "generatedAt": "2026-12-27T10:29:05.940Z"
+  },
+  "indexable": true
+}
