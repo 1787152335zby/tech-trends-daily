@@ -1,0 +1,156 @@
+{
+  "slug": "ai-in-2050-three-obsessions-and-a-utopia-51079804",
+  "title": "AI in 2050: Three obsessions and a utopia: Context, Claims, and Sources",
+  "description": "AI in 2050: Three obsessions and a utopia — Professor Bernhard Sch&#246;lkopf FRS looks to the future of AI. Read the context, source, and verification questions.",
+  "category": "ai-ml",
+  "type": "trend",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "sourceData": {
+    "id": "hn-51079804",
+    "name": "AI in 2050: Three obsessions and a utopia",
+    "fullName": "hn:ai-in-2050-three-obsessions-and-a-utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "description": "AI in 2050: Three obsessions and a utopia",
+    "language": "Various",
+    "stars": 144,
+    "starsGrowth": 144,
+    "forks": 0,
+    "openIssues": 0,
+    "topics": [],
+    "license": "N/A",
+    "createdAt": "2026-12-28T00:19:36.000Z",
+    "updatedAt": "2026-12-28T00:19:36.000Z",
+    "homepage": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "source": "hackernews",
+    "category": "ai-ml"
+  },
+  "relatedSlugs": [
+    "three-sites-made-215-128-best-software-pages-for-ai-perple-49536375",
+    "frontier-ai-arrives-in-laptop-sized-open-models-approximat-51062875",
+    "japan-s-word-of-the-year-is-gyurareru-a-term-for-losing-yo-51072023",
+    "epic-games-prohibits-ai-models-to-train-on-their-content-50988148"
+  ],
+  "tags": [],
+  "bodyHtml": "<p class=\"article-dek\"><strong>A concise reading guide to the original source, the discussion's attention signal, and the claims that still need verification.</strong></p>\n<h2>The short version</h2>\n<p>Professor Bernhard Sch&amp;#246;lkopf FRS looks to the future of AI.</p>\n<h2>Why it drew attention</h2>\n<p>The collected source record shows 144 points, 84 comments, and published 2026-12-28.</p>\n<p>Points and comments measure interest at one moment; they do not verify the linked article or settle the debate.</p>\n<h2>What to question</h2>\n<p>Check whether model, dataset, benchmark, cost, and deployment claims link to primary documentation or reproducible results.</p>\n<p>Distinguish statements in the original article from interpretations added in the comment thread.</p>\n<h2>Read it in this order</h2>\n<p>Open the linked source first and note its evidence. Then read the Hacker News comments for counterexamples, corrections, and additional references. Recheck any important conclusion against a primary source.</p>\n<h2>Bottom line</h2>\n<p>This discussion is useful as a map of questions and reactions, not as independent proof. The most reliable takeaway comes from comparing AI in 2050: Three obsessions and a utopia with the primary evidence it cites.</p>\n<h2>Read the original discussion</h2>\n<p>Open the original source, look for primary evidence, and consider corrections or later developments. Community voting provides context but does not verify a story's claims.</p>\n<h2>At a glance</h2>\n<div class=\"stats-box\">\n  <div class=\"stat\"><span class=\"stat-value\">▲ 144</span><span class=\"stat-label\">Hacker News Points</span></div>\n  <div class=\"stat\"><span class=\"stat-value\">💬 84</span><span class=\"stat-label\">Comments at collection</span></div>\n</div>\n<p>Hacker News points are a time-specific attention signal, not a software adoption metric.</p>\n<h2>Sources and methodology</h2>\n<p>This guide uses public records collected on 2026-12-28. Source completeness is <strong>High</strong>; this label is not a product rating.</p>\n<details class=\"evidence-details\">\n<summary>View the supporting source data</summary>\n<ul>\n  <li>\n    <strong>Comments at collection:</strong> 84\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51079804.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Points at collection:</strong> 144\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51079804.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Author:</strong> andsoitis\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51079804.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Hacker News item:</strong> 51.1M\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51079804.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Published:</strong> 2026-12-28\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51079804.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Story title:</strong> AI in 2050: Three obsessions and a utopia\n    — <a href=\"https://news.ycombinator.com/item?id=51079804\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Original source summary:</strong> Professor Bernhard Sch&amp;#246;lkopf FRS looks to the future of AI.\n    — <a href=\"https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n</ul>\n<h3>Evidence limitations</h3>\n<ul>\n  <li>Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.</li>\n  <li>Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed.</li>\n</ul>\n</details>\n<p><em>Data note:</em> This automated workflow updated the guide on 2026-12-28 from public Hacker News story records. Metrics can change after collection. No independent product testing or endorsement is claimed.</p>",
+  "evidence": {
+    "sourceId": "hn-51079804",
+    "fetchedAt": "2026-12-28T11:47:28.351Z",
+    "score": 100,
+    "officialUrls": [
+      "https://news.ycombinator.com/item?id=51079804",
+      "https://hacker-news.firebaseio.com/v0/item/51079804.json",
+      "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+    ],
+    "items": [
+      {
+        "label": "Comments at collection",
+        "value": "84",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51079804.json",
+        "observedAt": "2026-12-28T11:47:28.351Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Points at collection",
+        "value": "144",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51079804.json",
+        "observedAt": "2026-12-28T11:47:28.351Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Author",
+        "value": "andsoitis",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51079804.json",
+        "observedAt": "2026-12-28T11:47:28.351Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Hacker News item",
+        "value": "51079804",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51079804.json",
+        "observedAt": "2026-12-28T11:47:28.351Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Published",
+        "value": "2026-12-28T00:19:36.000Z",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51079804.json",
+        "observedAt": "2026-12-28T11:47:28.351Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Story title",
+        "value": "AI in 2050: Three obsessions and a utopia",
+        "url": "https://news.ycombinator.com/item?id=51079804",
+        "observedAt": "2026-12-28T11:47:28.351Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Original source summary",
+        "value": "Professor Bernhard Sch&#246;lkopf FRS looks to the future of AI.",
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+        "observedAt": "2026-12-28T11:47:28.351Z",
+        "kind": "documentation"
+      }
+    ],
+    "warnings": [
+      "Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.",
+      "Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed."
+    ]
+  },
+  "editorial": {
+    "mode": "deterministic",
+    "qualityScore": 92,
+    "claims": [
+      {
+        "text": "Comments at collection: 84 (observed 2026-12-28)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51079804.json"
+        ]
+      },
+      {
+        "text": "Points at collection: 144 (observed 2026-12-28)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51079804.json"
+        ]
+      },
+      {
+        "text": "Author: andsoitis (observed 2026-12-28)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51079804.json"
+        ]
+      },
+      {
+        "text": "Hacker News item: 51079804 (observed 2026-12-28)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51079804.json"
+        ]
+      },
+      {
+        "text": "Published: 2026-12-28T00:19:36.000Z (observed 2026-12-28)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51079804.json"
+        ]
+      },
+      {
+        "text": "Story title: AI in 2050: Three obsessions and a utopia (observed 2026-12-28)",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=51079804"
+        ]
+      },
+      {
+        "text": "Original source summary: Professor Bernhard Sch&#246;lkopf FRS looks to the future of AI. (observed 2026-12-28)",
+        "evidenceUrls": [
+          "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
+        ]
+      }
+    ],
+    "review": {
+      "status": "not-configured",
+      "issues": [],
+      "reviewedAt": "2026-12-28T11:47:28.351Z"
+    },
+    "generatedAt": "2026-12-28T11:47:28.351Z"
+  },
+  "indexable": true
+}
