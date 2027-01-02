@@ -1,0 +1,169 @@
+{
+  "slug": "show-hn-ooopsie-out-of-order-pipeline-simulator-and-intera-51146566",
+  "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer: Context, Claims, and Sources",
+  "description": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer — Step through a simulated out-of-order CPU a cycle at a time, in 3D. See the caches fill up, the branch predicto… Read the context, source, an…",
+  "category": "tools",
+  "type": "trend",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "sourceData": {
+    "id": "hn-51146566",
+    "name": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "fullName": "hn:show-hn-ooopsie-out-of-order-pipeline-simulator-and-interactive-explorer",
+    "url": "https://ooopsie.dev/",
+    "description": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "language": "Various",
+    "stars": 243,
+    "starsGrowth": 243,
+    "forks": 0,
+    "openIssues": 0,
+    "topics": [],
+    "license": "N/A",
+    "createdAt": "2027-01-01T13:29:19.000Z",
+    "updatedAt": "2027-01-01T13:29:19.000Z",
+    "homepage": "https://ooopsie.dev/",
+    "source": "hackernews",
+    "category": "tools"
+  },
+  "relatedSlugs": [
+    "show-hn-exitpath-open-source-ways-out-of-slack-notion-and-50547980",
+    "show-hn-redis-city-explore-how-redis-works-in-an-interacti-49676425",
+    "show-hn-600-1200x-realtime-tts-0-7-mb-distilled-kokorotts-51000025",
+    "show-hn-a-mashup-between-array-oriented-lang-and-korean-ha-50809004"
+  ],
+  "tags": [],
+  "bodyHtml": "<p class=\"article-dek\"><strong>A concise reading guide to the original source, the discussion's attention signal, and the claims that still need verification.</strong></p>\n<h2>The short version</h2>\n<p>Step through a simulated out-of-order CPU a cycle at a time, in 3D. See the caches fill up, the branch predictor get it wrong, and Spectre and Meltdown leak a secret.</p>\n<h2>Why it drew attention</h2>\n<p>The collected source record shows 243 points, 104 comments, and published 2027-01-01.</p>\n<p>Points and comments measure interest at one moment; they do not verify the linked article or settle the debate.</p>\n<h2>What to question</h2>\n<p>Identify the author's central claim, then look for primary documents, reproducible evidence, corrections, and important missing context.</p>\n<p>Distinguish statements in the original article from interpretations added in the comment thread.</p>\n<h2>Read it in this order</h2>\n<p>Open the linked source first and note its evidence. Then read the Hacker News comments for counterexamples, corrections, and additional references. Recheck any important conclusion against a primary source.</p>\n<h2>Bottom line</h2>\n<p>This discussion is useful as a map of questions and reactions, not as independent proof. The most reliable takeaway comes from comparing Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer with the primary evidence it cites.</p>\n<h2>Read the original discussion</h2>\n<p>Open the original source, look for primary evidence, and consider corrections or later developments. Community voting provides context but does not verify a story's claims.</p>\n<h2>At a glance</h2>\n<div class=\"stats-box\">\n  <div class=\"stat\"><span class=\"stat-value\">▲ 243</span><span class=\"stat-label\">Hacker News Points</span></div>\n  <div class=\"stat\"><span class=\"stat-value\">💬 104</span><span class=\"stat-label\">Comments at collection</span></div>\n</div>\n<p>Hacker News points are a time-specific attention signal, not a software adoption metric.</p>\n<h2>Sources and methodology</h2>\n<p>This guide uses public records collected on 2027-01-02. Source completeness is <strong>High</strong>; this label is not a product rating.</p>\n<details class=\"evidence-details\">\n<summary>View the supporting source data</summary>\n<ul>\n  <li>\n    <strong>Comments at collection:</strong> 104\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51146566.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Points at collection:</strong> 243\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51146566.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Author:</strong> mattgodbolt\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51146566.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Discussion text:</strong> A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https:&amp;#x2F;&amp;#x2F;xania.org&amp;#x2F;202701&amp;#x2F;introducing-ooopsie has more details)\n    — <a href=\"https://news.ycombinator.com/item?id=51146566\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Hacker News item:</strong> 51.1M\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51146566.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Published:</strong> 2027-01-01\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51146566.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Story title:</strong> Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer\n    — <a href=\"https://news.ycombinator.com/item?id=51146566\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Original source summary:</strong> Step through a simulated out-of-order CPU a cycle at a time, in 3D. See the caches fill up, the branch predictor get it wrong, and Spectre and Meltdown leak a secret.\n    — <a href=\"https://ooopsie.dev/\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n</ul>\n<h3>Evidence limitations</h3>\n<ul>\n  <li>Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.</li>\n  <li>Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed.</li>\n</ul>\n</details>\n<p><em>Data note:</em> This automated workflow updated the guide on 2027-01-02 from public Hacker News story records. Metrics can change after collection. No independent product testing or endorsement is claimed.</p>",
+  "evidence": {
+    "sourceId": "hn-51146566",
+    "fetchedAt": "2027-01-02T10:33:27.902Z",
+    "score": 100,
+    "officialUrls": [
+      "https://news.ycombinator.com/item?id=51146566",
+      "https://hacker-news.firebaseio.com/v0/item/51146566.json",
+      "https://ooopsie.dev/"
+    ],
+    "items": [
+      {
+        "label": "Comments at collection",
+        "value": "104",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51146566.json",
+        "observedAt": "2027-01-02T10:33:27.902Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Points at collection",
+        "value": "243",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51146566.json",
+        "observedAt": "2027-01-02T10:33:27.902Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Author",
+        "value": "mattgodbolt",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51146566.json",
+        "observedAt": "2027-01-02T10:33:27.902Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Discussion text",
+        "value": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https:&#x2F;&#x2F;xania.org&#x2F;202701&#x2F;introducing-ooopsie has more details)",
+        "url": "https://news.ycombinator.com/item?id=51146566",
+        "observedAt": "2027-01-02T10:33:27.902Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Hacker News item",
+        "value": "51146566",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51146566.json",
+        "observedAt": "2027-01-02T10:33:27.902Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Published",
+        "value": "2027-01-01T13:29:19.000Z",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51146566.json",
+        "observedAt": "2027-01-02T10:33:27.902Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Story title",
+        "value": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+        "url": "https://news.ycombinator.com/item?id=51146566",
+        "observedAt": "2027-01-02T10:33:27.902Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Original source summary",
+        "value": "Step through a simulated out-of-order CPU a cycle at a time, in 3D. See the caches fill up, the branch predictor get it wrong, and Spectre and Meltdown leak a secret.",
+        "url": "https://ooopsie.dev/",
+        "observedAt": "2027-01-02T10:33:27.902Z",
+        "kind": "documentation"
+      }
+    ],
+    "warnings": [
+      "Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.",
+      "Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed."
+    ]
+  },
+  "editorial": {
+    "mode": "deterministic",
+    "qualityScore": 92,
+    "claims": [
+      {
+        "text": "Comments at collection: 104 (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51146566.json"
+        ]
+      },
+      {
+        "text": "Points at collection: 243 (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51146566.json"
+        ]
+      },
+      {
+        "text": "Author: mattgodbolt (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51146566.json"
+        ]
+      },
+      {
+        "text": "Discussion text: A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( https:&#x2F;&#x2F;xania.org&#x2F;202…",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=51146566"
+        ]
+      },
+      {
+        "text": "Hacker News item: 51146566 (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51146566.json"
+        ]
+      },
+      {
+        "text": "Published: 2027-01-01T13:29:19.000Z (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51146566.json"
+        ]
+      },
+      {
+        "text": "Story title: Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=51146566"
+        ]
+      },
+      {
+        "text": "Original source summary: Step through a simulated out-of-order CPU a cycle at a time, in 3D. See the caches fill up, the branch predictor get it wrong, and Spectre and Meltdown leak a secret. (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://ooopsie.dev/"
+        ]
+      }
+    ],
+    "review": {
+      "status": "not-configured",
+      "issues": [],
+      "reviewedAt": "2027-01-02T10:33:27.902Z"
+    },
+    "generatedAt": "2027-01-02T10:33:27.902Z"
+  },
+  "indexable": true
+}

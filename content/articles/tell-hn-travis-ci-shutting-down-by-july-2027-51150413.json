@@ -1,0 +1,155 @@
+{
+  "slug": "tell-hn-travis-ci-shutting-down-by-july-2027-51150413",
+  "title": "Tell HN: Travis CI shutting down by July 2027: Context, Claims, and Sources",
+  "description": "Tell HN: Travis CI shutting down by July 2027 — I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you f… Read the context, source, and verification questions.",
+  "category": "devops",
+  "type": "trend",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "sourceData": {
+    "id": "hn-51150413",
+    "name": "Tell HN: Travis CI shutting down by July 2027",
+    "fullName": "hn:tell-hn-travis-ci-shutting-down-by-july-2027",
+    "url": "https://news.ycombinator.com/item?id=51150413",
+    "description": "Tell HN: Travis CI shutting down by July 2027",
+    "language": "Various",
+    "stars": 396,
+    "starsGrowth": 396,
+    "forks": 0,
+    "openIssues": 0,
+    "topics": [],
+    "license": "N/A",
+    "createdAt": "2027-01-01T18:48:35.000Z",
+    "updatedAt": "2027-01-01T18:48:35.000Z",
+    "homepage": "",
+    "source": "hackernews",
+    "category": "devops"
+  },
+  "relatedSlugs": [
+    "reverse-engineering-my-coway-air-purifier-to-ditch-the-clo-50474959",
+    "aws-emulator-50456631",
+    "paperpilot-zero-cloud-pure-rust-pdf-engine-with-wasm-and-m-50238739",
+    "inside-zcode-silently-uploading-your-git-history-to-the-cl-49750694"
+  ],
+  "tags": [],
+  "bodyHtml": "<p class=\"article-dek\"><strong>A concise reading guide to the original source, the discussion's attention signal, and the claims that still need verification.</strong></p>\n<h2>The short version</h2>\n<p>I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI&amp;#x2F;CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI&amp;#x2F;CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.</p>\n<h2>Why it drew attention</h2>\n<p>The collected source record shows 396 points, 103 comments, and published 2027-01-01.</p>\n<p>Points and comments measure interest at one moment; they do not verify the linked article or settle the debate.</p>\n<h2>What to question</h2>\n<p>Identify the author's central claim, then look for primary documents, reproducible evidence, corrections, and important missing context.</p>\n<p>Distinguish statements in the original article from interpretations added in the comment thread.</p>\n<h2>Read it in this order</h2>\n<p>Open the linked source first and note its evidence. Then read the Hacker News comments for counterexamples, corrections, and additional references. Recheck any important conclusion against a primary source.</p>\n<h2>Bottom line</h2>\n<p>This discussion is useful as a map of questions and reactions, not as independent proof. The most reliable takeaway comes from comparing Tell HN: Travis CI shutting down by July 2027 with the primary evidence it cites.</p>\n<h2>Read the original discussion</h2>\n<p>Open the original source, look for primary evidence, and consider corrections or later developments. Community voting provides context but does not verify a story's claims.</p>\n<h2>At a glance</h2>\n<div class=\"stats-box\">\n  <div class=\"stat\"><span class=\"stat-value\">▲ 396</span><span class=\"stat-label\">Hacker News Points</span></div>\n  <div class=\"stat\"><span class=\"stat-value\">💬 103</span><span class=\"stat-label\">Comments at collection</span></div>\n</div>\n<p>Hacker News points are a time-specific attention signal, not a software adoption metric.</p>\n<h2>Sources and methodology</h2>\n<p>This guide uses public records collected on 2027-01-02. Source completeness is <strong>High</strong>; this label is not a product rating.</p>\n<details class=\"evidence-details\">\n<summary>View the supporting source data</summary>\n<ul>\n  <li>\n    <strong>Comments at collection:</strong> 103\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51150413.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Points at collection:</strong> 396\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51150413.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Author:</strong> smsm42\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51150413.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Discussion text:</strong> I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI&amp;#x2F;CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI&amp;#x2F;CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.\n    — <a href=\"https://news.ycombinator.com/item?id=51150413\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Hacker News item:</strong> 51.2M\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51150413.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Published:</strong> 2027-01-01\n    — <a href=\"https://hacker-news.firebaseio.com/v0/item/51150413.json\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n  <li>\n    <strong>Story title:</strong> Tell HN: Travis CI shutting down by July 2027\n    — <a href=\"https://news.ycombinator.com/item?id=51150413\" rel=\"nofollow noopener\" target=\"_blank\">official record</a>\n  </li>\n</ul>\n<h3>Evidence limitations</h3>\n<ul>\n  <li>Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.</li>\n  <li>Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed.</li>\n</ul>\n</details>\n<p><em>Data note:</em> This automated workflow updated the guide on 2027-01-02 from public Hacker News story records. Metrics can change after collection. No independent product testing or endorsement is claimed.</p>",
+  "evidence": {
+    "sourceId": "hn-51150413",
+    "fetchedAt": "2027-01-02T10:33:26.900Z",
+    "score": 100,
+    "officialUrls": [
+      "https://news.ycombinator.com/item?id=51150413",
+      "https://hacker-news.firebaseio.com/v0/item/51150413.json"
+    ],
+    "items": [
+      {
+        "label": "Comments at collection",
+        "value": "103",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51150413.json",
+        "observedAt": "2027-01-02T10:33:26.900Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Points at collection",
+        "value": "396",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51150413.json",
+        "observedAt": "2027-01-02T10:33:26.900Z",
+        "kind": "attention-metric"
+      },
+      {
+        "label": "Author",
+        "value": "smsm42",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51150413.json",
+        "observedAt": "2027-01-02T10:33:26.900Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Discussion text",
+        "value": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI&#x2F;CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI&#x2F;CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.",
+        "url": "https://news.ycombinator.com/item?id=51150413",
+        "observedAt": "2027-01-02T10:33:26.900Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Hacker News item",
+        "value": "51150413",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51150413.json",
+        "observedAt": "2027-01-02T10:33:26.900Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Published",
+        "value": "2027-01-01T18:48:35.000Z",
+        "url": "https://hacker-news.firebaseio.com/v0/item/51150413.json",
+        "observedAt": "2027-01-02T10:33:26.900Z",
+        "kind": "discussion"
+      },
+      {
+        "label": "Story title",
+        "value": "Tell HN: Travis CI shutting down by July 2027",
+        "url": "https://news.ycombinator.com/item?id=51150413",
+        "observedAt": "2027-01-02T10:33:26.900Z",
+        "kind": "discussion"
+      }
+    ],
+    "warnings": [
+      "Hacker News points and comments are time-specific attention signals, not independent verification of the linked claims.",
+      "Official metadata was collected as source evidence; no independent installation, benchmark, security audit, or practical product evaluation is claimed."
+    ]
+  },
+  "editorial": {
+    "mode": "deterministic",
+    "qualityScore": 92,
+    "claims": [
+      {
+        "text": "Comments at collection: 103 (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51150413.json"
+        ]
+      },
+      {
+        "text": "Points at collection: 396 (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51150413.json"
+        ]
+      },
+      {
+        "text": "Author: smsm42 (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51150413.json"
+        ]
+      },
+      {
+        "text": "Discussion text: I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI&#x2F;CD solutions. The competitive la…",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=51150413"
+        ]
+      },
+      {
+        "text": "Hacker News item: 51150413 (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51150413.json"
+        ]
+      },
+      {
+        "text": "Published: 2027-01-01T18:48:35.000Z (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://hacker-news.firebaseio.com/v0/item/51150413.json"
+        ]
+      },
+      {
+        "text": "Story title: Tell HN: Travis CI shutting down by July 2027 (observed 2027-01-02)",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/item?id=51150413"
+        ]
+      }
+    ],
+    "review": {
+      "status": "not-configured",
+      "issues": [],
+      "reviewedAt": "2027-01-02T10:33:26.900Z"
+    },
+    "generatedAt": "2027-01-02T10:33:26.900Z"
+  },
+  "indexable": true
+}

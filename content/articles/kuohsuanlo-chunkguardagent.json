@@ -34,10 +34,10 @@
     "category": "backend"
   },
   "relatedSlugs": [
+    "3d-printing-how-we-print-our-own-server-parts-51122560",
     "the-backend-that-ran-every-game-we-made-ten-years-and-coun-49799702",
     "tailscale-traces-database-corruption-to-16y-o-sqlite-wal-r-49272832",
-    "steelbrain-metal2vulkan",
-    "shiroryu9-community-ops-kit"
+    "steelbrain-metal2vulkan"
   ],
   "tags": [
     "bytecode-instrumentation",
